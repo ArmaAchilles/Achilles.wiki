@@ -1,4 +1,5 @@
 * [Home](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/home)
+* [About the Add-on](https://forums.bistudio.com/topic/191113-ares-mod-achilles-expansion/)
 * [Ares Wiki](https://github.com/astruyk/Ares/wiki)
 * [Considerations for Reinforcement Module](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Considerations-for-Reinforcement-Module)
 * [Custom Modules](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Custom-Modules)
