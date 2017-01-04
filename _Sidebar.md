@@ -1,1 +1,4 @@
 - [Home](https://github.com/oOKexOo/AresModAchillesExpansion/wiki)
+- [For general Zeus players](https://github.com/oOKexOo/AresModAchillesExpansion/wiki)
+- [Scripting as Zeus players](https://github.com/oOKexOo/AresModAchillesExpansion/wiki)
+- [For mission designers and server hosters](https://github.com/oOKexOo/AresModAchillesExpansion/wiki)
