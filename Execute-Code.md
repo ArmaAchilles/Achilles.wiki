@@ -16,4 +16,4 @@ Note that the module will be still available for admins.
 ###Build-in script arguments:
 There are two arguments available for your script:
 - &#95;this select 0&nbsp;&nbsp;&nbsp;&nbsp;ARRAY&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;xyz position where the module was placed.
-- &#95;this select 1&nbsp;&nbsp;&nbsp;&nbsp;_OBJECT_&nbsp;&nbsp;&nbsp;&nbsp;Returns the object on which the module was placed. Returns [ObjNull](https://community.bistudio.com/wiki/objNull) if the module was not placed on an object.
+- &#95;this select 1&nbsp;&nbsp;&nbsp;&nbsp;_OBJECT_&nbsp;&nbsp;&nbsp;&nbsp;Returns [ObjNull](https://community.bistudio.com/wiki/objNull) or the object on which the module was placed.
