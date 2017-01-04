@@ -1,7 +1,6 @@
-## Note:
+### Note:
 The Achilles Wiki provides information about the Add-on "Ares Mod - Achilles Expansion" and Zeus in general.
 
-## Table of content
 ### For general Zeus players ###
 * [Zeus Guides](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Zeus-Guides)
 * [Tips and Tricks](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Tips-and-Tricks)
