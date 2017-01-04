@@ -3,7 +3,7 @@
 * [Tips and Tricks](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Home)
 * [Selection option](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Home)
 * [Key assignements](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Home)
-* [Placing modules](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Home)
+* [Informative Module Icons](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Informative-Module-Icons)
 
 ### Scripting as Zeus players
 * [Execute Code](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Home)
