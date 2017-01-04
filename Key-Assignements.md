@@ -1,7 +1,14 @@
+###Content:
+1. [Vanilla key assignments](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Key-Assignements#Vanilla-key-assignments)
+2. [Restricting the module](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Key-Assignements#aresachilles-key-assignments)
+
+
+###Vanilla key assignments:
 Note that there are vanilla hotkeys for Zeus which can be changed in game.<br>
 
 ![](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/ingame_controls_settings.png)<br><br>
 
+###Ares/Achilles key assignments:
 You can see all additional hotkeys comming with this add-on in the table below.
 
 Hotkey | Description
