@@ -1,5 +1,8 @@
-- [Home](https://github.com/oOKexOo/AresModAchillesExpansion/wiki)
-- [For general Zeus players](https://github.com/oOKexOo/AresModAchillesExpansion/wiki#for-general-zeus-players)
-- [Scripting as Zeus players](https://github.com/oOKexOo/AresModAchillesExpansion/wiki#scripting-as-zeus-players)
-- [For mission designers and server hosters](https://github.com/oOKexOo/AresModAchillesExpansion/wiki#for-mission-designers-and-server-hosters)
-- [For add-on creators](https://github.com/oOKexOo/AresModAchillesExpansion/wiki#for-add-on-creators)
+* [Ares Wiki](https://github.com/astruyk/Ares/wiki)
+* [Informative Module Icons](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Informative-Module-Icons)
+* [Key Assignements](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Key-Assignements)
+* [Selection option](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Selection_Option)
+* [Tips and Tricks](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Tips-and-Tricks)
+* [Zeus Guides](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Zeus-Guides)
+
+
