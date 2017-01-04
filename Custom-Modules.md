@@ -5,13 +5,22 @@
 4. [Dynamic Dialogs](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Custom-Modules#dynamic-dialogs) 
 
 ###Note:
-This page is dedicated to the "Execute Code" module. This module allows you executing scripts and thus, also implementing [[Custom Modules]].
+This page is dedicated to how to register custom module. In addition, you can find here some useful functions for your module script.
 
 ###Register Custom Module:
 As in Ares you can define your own custom modules. The function to register custom modules is [`Ares_fnc_RegisterCustomModule`](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/%40AresModAchillesExpansion/addons/functions_f_ares/common/fn_RegisterCustomModule.sqf).<br>
-There are two wais to use that function:<br>
+The function takes three arguments:
+- &#95;this select 0&nbsp;&nbsp;&nbsp;&nbsp;_STRING_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Module Category Name (If the name already exists, the modul will be appended to that category)
+- &#95;this select 1&nbsp;&nbsp;&nbsp;&nbsp;_STRING_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Module Name (If the module already exists, the old module gets overridden).
+- &#95;this select 2&nbsp;&nbsp;&nbsp;&nbsp;_CODE_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Code that is executed when the module is placed.<br>
 
-1) You can define a custom module in the mission. As an example you can place the code below in [init.sqf](https://community.bistudio.com/wiki/Event_Scripts) of your mission:
+There are two arguments available for your script:
+- &#95;this select 0&nbsp;&nbsp;&nbsp;&nbsp;_ARRAY_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns [position AGLS](https://community.bistudio.com/wiki/Position#PositionAGLS) where the module was placed.
+- &#95;this select 1&nbsp;&nbsp;&nbsp;&nbsp;_OBJECT_&nbsp;&nbsp;&nbsp;&nbsp;Returns [ObjNull](https://community.bistudio.com/wiki/objNull) or the [object](https://community.bistudio.com/wiki/Object) on which the module was placed.<br>
+
+There are two ways to integrate that function:<br>
+
+1) You can define a custom module in the mission. As an example you can place the code below in the [init.sqf](https://community.bistudio.com/wiki/Event_Scripts) of your mission:
 
 > if (local player and (isClass (configFile >> "CfgPatches" >> "achilles_modules_f_achilles"))) then<br>
 > {<br>
@@ -55,3 +64,33 @@ As you see in the line with [systemChat](https://community.bistudio.com/wiki/sys
 - &#95;selected_object&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ARRAY_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Array of selected [objects](https://community.bistudio.com/wiki/Object).
 
 ###Dynamic Dialogs:
+A good module needs a GUI. For this purpose Ares provides a dynamic dialog which is extended in Achilles.<br>
+The function to create dynamic dialogs is [`Ares_fnc_ShowChooseDialog`](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/%40AresModAchillesExpansion/addons/ui_f/functions/dynamic/fn_ShowChooseDialog.sqf).<br>
+The function takes two to three arguments:
+- &#95;this select 0&nbsp;&nbsp;&nbsp;&nbsp;_STRING_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dialog Title (will be displayed in the header)
+- &#95;this select 1&nbsp;&nbsp;&nbsp;&nbsp;_ARRAY_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Array of arrays (see below)
+- &#95;this select 2&nbsp;&nbsp;&nbsp;&nbsp;_STRING_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(optional) Name of a custom function that gets executed when the dialog is opened, closed and when the value of a combo box was changed.<br>
+
+The array of arrays can have different structures. One array corresponds to one GUI choice element.
+
+Control Type | _this select _i | Data Type | Description
+--- | --- | --- | ---
+All Types | _i = 0 | _STRING_ | Label of the choice
+Combo Box | _i = 1 | _ARRAY_ | Array of strings corresponding to the different choices
+          | _i = 2 | _SCALAR_ | (optional) Default choice (index given by array of choices starting with 0
+Text | _i = 1 | _STRING_ | Has to be an empty string ""
+     | _i = 2 | _STRING_ | (optional) Default string in the text window.
+Slider | _i = 1 | _STRING_ | String has to be "SLIDER"
+     | _i = 2 | _SCALAR_ | (optional) Default slider value (between 0 and 1).
+Sides | _i = 1 | _STRING_ | String has to be "ALLSIDES" (include [sideLogic](https://community.bistudio.com/wiki/sideLogic)) or "SIDES" (excludes [sideLogic](https://community.bistudio.com/wiki/sideLogic))
+     | _i = 2 | _SCALAR_ | (optional) Default side<br>
+
+The function returns an array which contains all the choices in the order the GUI choice elements were given.
+The data type of the array element depends on the Control Type:<br>
+
+Control Type | Data Type | Description
+--- | --- | ---
+Combo Box | _SCALAR_ | Choice index (index given by array of choices starting with 0).
+Text | _STRING_ | Retruns the text.
+Slider | _SCALAR_ | Returns the slider value (between 0 and 1).
+Sides | _SCALAR_ | Returns the sides index
