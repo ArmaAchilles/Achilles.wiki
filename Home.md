@@ -13,7 +13,7 @@
 
 ### For mission designers and server hosters
 * [Zeus Setup](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Zeus-Setup)
-* [Custom Music](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Home)
+* [Custom Music](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Custom-Music)
 * [Using ACE3](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Home)
 
 ### For add-on creators
