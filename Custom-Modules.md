@@ -50,4 +50,8 @@ A template to integrate the [Selection Option] is presented below:
 > &nbsp;&nbsp;&nbsp;&nbsp;systemChat str [_module_position, _selected_objects];<br>
 > }] call Ares_fnc_RegisterCustomModule;
 
+As you see in the line with [systemChat](https://community.bistudio.com/wiki/systemChat), there are two private variables available:
+- &#95;module_position&nbsp;&nbsp;&nbsp;&nbsp;_ARRAY_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns [position AGLS](https://community.bistudio.com/wiki/Position#PositionAGLS) where the module was placed.
+- &#95;selected_object&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ARRAY_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Array of selected [objects](https://community.bistudio.com/wiki/Object).
+
 ###Dynamic Dialogs:
