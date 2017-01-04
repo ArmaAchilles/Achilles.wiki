@@ -3,4 +3,4 @@
 
 ###Questions & Answers:
 ####Why can't I run Ares and Ares Mod - Achilles Expansion at the same time?
-Since Achilles is based on Ares it would be the same as you would run two versions of the same client add-on at the same time. On the client side they will interfere with eachother. In contrast, on the server side there is no problem to allow both add-ons such that players can choose which of the two they want to use.
+Since Achilles is based on Ares it would be the same as you would run two versions of the same client add-on at the same time. They will interfere with eachother on the client side. In contrast, on the server side there is no problem to allow both add-ons such that players can choose which of the two they want to use.
