@@ -29,5 +29,5 @@ The Achilles Wiki provides information about the add-on "Ares Mod - Achilles Exp
 * [Custom Music](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Custom-Music)
 * [Using ACE3](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Using-ACE3)
 
-### For add-on creators
+### For unit and vehicle add-on creators
 * [Considerations for Reinforcement Module](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Considerations-for-Reinforcement-Module)
