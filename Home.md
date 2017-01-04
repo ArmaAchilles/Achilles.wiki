@@ -10,13 +10,14 @@ The Achilles Wiki provides information about the add-on "Ares Mod - Achilles Exp
 * [Ares Wiki](https://github.com/astruyk/Ares/wiki)
 
 ### Scripting as Zeus players
-* [Execute Code](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Home)
-* [Custom Modules](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Home)
+* [Execute Code](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Execute-Code)
+* [Custom Modules](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Custom-Modules)
 
 ### For mission designers and server hosters
 * [Zeus Setup](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Zeus-Setup)
+* [Restrict Code Execute](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Execute-Code)
 * [Custom Music](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Custom-Music)
-* [Using ACE3](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Home)
+* [Using ACE3](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Using-ACE3)
 
 ### For add-on creators
-* [Considerations for reinforcement module](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Home)
+* [Considerations for Reinforcement Module](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Considerations-for-Reinforcement-Module)
