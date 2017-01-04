@@ -1,4 +1,5 @@
 - [Home](https://github.com/oOKexOo/AresModAchillesExpansion/wiki)
-- [For general Zeus players](https://github.com/oOKexOo/AresModAchillesExpansion/wiki)
-- [Scripting as Zeus players](https://github.com/oOKexOo/AresModAchillesExpansion/wiki)
-- [For mission designers and server hosters](https://github.com/oOKexOo/AresModAchillesExpansion/wiki)
+- [For general Zeus players](https://github.com/oOKexOo/AresModAchillesExpansion/wiki#for-general-zeus-players)
+- [Scripting as Zeus players](https://github.com/oOKexOo/AresModAchillesExpansion/wiki#scripting-as-zeus-players)
+- [For mission designers and server hosters](https://github.com/oOKexOo/AresModAchillesExpansion/wiki#for-mission-designers-and-server-hosters)
+- [For add-on creators](https://github.com/oOKexOo/AresModAchillesExpansion/wiki#for-add-on-creators)
