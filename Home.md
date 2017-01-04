@@ -9,6 +9,7 @@
 The Achilles Wiki provides information about the add-on "Ares Mod - Achilles Expansion" and about Zeus in general.
 
 ### For general Zeus players ###
+* [About the Add-on](https://forums.bistudio.com/topic/191113-ares-mod-achilles-expansion/)
 * [Zeus Guides](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Zeus-Guides)
 * [Tips and Tricks](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Tips-and-Tricks)
 * [Selection option](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Selection-Option)
