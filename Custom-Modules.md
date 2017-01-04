@@ -15,12 +15,12 @@ There are two wais to use that function:<br>
 
 > if (local player and (isClass (configFile >> "CfgPatches" >> "achilles_modules_f_achilles"))) then<br>
 > {<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;// Ares is loaded, register the custom module.<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;["My Category", "My Module",<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;{<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_module_position = param [0,[0,0,0],[[]]];<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_module_position = param [0,[0,0,0],&#91;&#91;&#93;&#93;];<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_selected_object = param [1,ObjNull,[ObjNull]];<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;systemChat fromat ["Module position: %1\nSelected Object: %2", _module_position, _selected_object ]<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;systemChat format ["Module position: %1", _module_position];<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;systemChat format ["Selected Object: %1", _selected_object ]<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;}] call Ares_fnc_RegisterCustomModule;<br>
 > };<br>
 
@@ -28,5 +28,26 @@ There are two wais to use that function:<br>
 
 ###Integrate Selection Option:
 A template to integrate the [Selection Option] is presented below:
+> ["My Category", "My Module",<br>
+> {<br>
+> &nbsp;&nbsp;&nbsp;&nbsp; private "_selected_objects";
+> &nbsp;&nbsp;&nbsp;&nbsp; _module_position = param [0,[0,0,0],&#91;&#91;&#93;&#93;];<br>
+> &nbsp;&nbsp;&nbsp;&nbsp; _selected_object = param [1,ObjNull,[ObjNull]];<br>
+> &nbsp;&nbsp;&nbsp;&nbsp; <br>
+> &nbsp;&nbsp;&nbsp;&nbsp;if (isNull _selected_object) then<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;{<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_selected_objects = ["objects"] call Achilles_fnc_SelectUnits;<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;} else<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;{<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_selected_objects = [_selected_object];<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;};<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;if (isNil "_selected_objects") exitWith {};<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;if (count _selected_objects == 0) exitWith <br>
+> &nbsp;&nbsp;&nbsp;&nbsp;{<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;["No object was selected!"] call Ares_fnc_ShowZeusMessage;<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;playSound "FD_Start_F"<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;};<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;systemChat str [_module_position, _selected_objects];<br>
+> }] call Ares_fnc_RegisterCustomModule;
 
 ###Dynamic Dialogs:
