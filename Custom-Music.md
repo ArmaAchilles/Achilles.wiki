@@ -4,14 +4,20 @@ In order to get it working properly, you have to define the "name", "duration" a
 - More information about custom music in missions is available in the [BIKI](https://community.bistudio.com/wiki/Description.ext#CfgMusic).<br>
 
 ###Example:
-> class&nbsp;CfgMusic<br>
+> class CfgMusic<br>
 > {<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;tracks[]={};<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;class&nbsp;ArmA2_Reforger<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;class ArmA2_Reforger<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;{<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;name&nbsp;=&nbsp;"ArmA2&nbsp;Reforger";&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;Display&nbsp;Name<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;duration&nbsp;=&nbsp;155;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;Given&nbsp;in&nbsp;seconds;&nbsp;Is&nbsp;converted&nbsp;in&nbsp;mm:ss&nbsp;and&nbsp;shown&nbsp;in&nbsp;Zeus&nbsp;interface.<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;musicClass&nbsp;=&nbsp;"Lead";&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;Definition&nbsp;needed&nbsp;in&nbsp;order&nbsp;to&nbsp;unlock&nbsp;the&nbsp;music&nbsp;(can&nbsp;be&nbsp;"Lead",&nbsp;"Action",&nbsp;"Stealth",&nbsp;"Calm".<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sound[]&nbsp;=&nbsp;{"music\Ambient08_Reforger.ogg",&nbsp;db+10,&nbsp;1.0};<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// Display Name<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;name = "ArmA2 Reforger";<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// Given in seconds; Is converted in mm:ss and shown in Zeus interface.<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;duration = 155;<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// Definition needed in order to unlock the music (can be "Lead", "Action", "Stealth", "Calm".<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;musicClass = "Lead";<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sound[] = {"music\Ambient08_Reforger.ogg", db+10, 1.0};<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;};<br>
-> };<br>
+> };
