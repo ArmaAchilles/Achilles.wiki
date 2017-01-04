@@ -1,3 +1,10 @@
+### Content:
+1. [Note](https://github.com/oOKexOo/AresModAchillesExpansion/wiki#note)
+2. [For general Zeus players](https://github.com/oOKexOo/AresModAchillesExpansion/wiki#for-general-zeus-players)
+3. [Scripting as Zeus players](https://github.com/oOKexOo/AresModAchillesExpansion/wiki#scripting-as-zeus-players)
+4. [For mission designers and server hosters](https://github.com/oOKexOo/AresModAchillesExpansion/wiki#for-mission-designers-and-server-hosters)
+5. [For add-on creators](https://github.com/oOKexOo/AresModAchillesExpansion/wiki#for-add-on-creators)
+
 ### Note:
 The Achilles Wiki provides information about the add-on "Ares Mod - Achilles Expansion" and about Zeus in general.
 
