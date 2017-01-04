@@ -5,6 +5,7 @@
 * [Custom Modules](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Custom-Modules)
 * [Custom Music](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Custom-Music)
 * [Execute Code](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Execute-Code)
+* [FAQ](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/FAQ)
 * [Informative Module Icons](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Informative-Module-Icons)
 * [Key Assignements](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Key-Assignements)
 * [Restrict Code Execute](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Execute-Code)
