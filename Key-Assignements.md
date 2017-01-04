@@ -1,0 +1,15 @@
+#Key Assignements
+
+Note that there are build-in hotkeys for Zeus which can be looked up and changed in game.<br>
+
+You can see all additional hotkeys comming with this add-on in the table below.
+
+Hotkey | Description
+--- | ---
+**`LEFT CTRL`** + 2x **`LMB`** | ... on a unit icon in order to remote control the unit.
+**`LEFT SHIFT`** + **`G`** | Forces passengers (including players) of the current selected vehicle to eject (para drop for aircrafts).
+**`LEFT CTRL`** + **`LEFT SHIFT`** + **`C`** | Deep copy current selected units.
+**`LEFT CTRL`** + **`LEFT SHIFT`** + **`V`** | Paste deep copied units at mouse location.
+Countermeasure key | Force current selected unit to throw smoke / to pop smoke / to drop flares if available.
+**`LEFT CTRL`** + **`G`** | Group selected advanced compsition.
+**`LEFT CTRL`** + **`LEFT SHIFT`** + **`G`** | Ungroup selected advenced composition.	
