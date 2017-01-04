@@ -1,5 +1,5 @@
 ###Note:
-This page is dedicated to the "Execute Code" module.
+This page is dedicated to the "Execute Code" module. This module allows you executing scripts and also implementing [[Custom Modules]].
 
 ###Restricting the module:
 The "Execute Code" module is very powerful for a Zeus with knowledge of scripting. With great power there also comes responsibility.<br>
