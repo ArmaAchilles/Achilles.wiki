@@ -2,7 +2,7 @@
 ### For general Zeus players ###
 * [Tips and Tricks](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Home)
 * [Selection option](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Home)
-* [Key assignements](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Home)
+* [Key Assignements](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Key-Assignements)
 * [Informative Module Icons](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Informative-Module-Icons)
 
 ### Scripting as Zeus players
