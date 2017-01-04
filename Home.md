@@ -25,6 +25,7 @@ The Achilles Wiki provides information about the add-on "Ares Mod - Achilles Exp
 ### For mission designers and server hosters
 * [Zeus Setup](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Zeus-Setup)
 * [Restrict Code Execute](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Execute-Code)
+* [Custom Modules](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Custom-Modules)
 * [Custom Music](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Custom-Music)
 * [Using ACE3](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Using-ACE3)
 
