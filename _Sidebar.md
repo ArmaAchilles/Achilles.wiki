@@ -1,3 +1,4 @@
+* [Home](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/home)
 * [Ares Wiki](https://github.com/astruyk/Ares/wiki)
 * [Considerations for Reinforcement Module](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Considerations-for-Reinforcement-Module)
 * [Custom Modules](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Custom-Modules)
