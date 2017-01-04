@@ -82,8 +82,8 @@ Text | _i = 1 | _STRING_ | Has to be an empty string ""
      | _i = 2 | _STRING_ | (optional) Default string in the text window.
 Slider | _i = 1 | _STRING_ | String has to be "SLIDER"
      | _i = 2 | _SCALAR_ | (optional) Default slider value (between 0 and 1).
-Sides | _i = 1 | _STRING_ | String has to be "ALLSIDES" (include [sideLogic](https://community.bistudio.com/wiki/sideLogic)) or "SIDES" (excludes [sideLogic](https://community.bistudio.com/wiki/sideLogic))
-     | _i = 2 | _SCALAR_ | (optional) Default side<br>
+Sides | _i = 1 | _STRING_ | String has to be "ALLSIDE" (include [sideLogic](https://community.bistudio.com/wiki/sideLogic)) or "SIDE" (excludes [sideLogic](https://community.bistudio.com/wiki/sideLogic))
+     | _i = 2 | _SCALAR_ | (optional) Default side (0 => sideLogic; 1 => east; 2 => west; 3 => independent; 4 => civilian)<br>
 
 The function returns an array which contains all the choices in the order the GUI choice elements were given.
 The data type of the array element depends on the Control Type:<br>
@@ -93,4 +93,4 @@ Control Type | Data Type | Description
 Combo Box | _SCALAR_ | Choice index (index given by array of choices starting with 0).
 Text | _STRING_ | Returns the text.
 Slider | _SCALAR_ | Returns the slider value (between 0 and 1).
-Sides | _SCALAR_ | Returns the sides index
+Sides | _SCALAR_ | Returns the sides index (0 => sideLogic; 1 => east; 2 => west; 3 => independent; 4 => civilian)
