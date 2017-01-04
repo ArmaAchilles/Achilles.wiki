@@ -1,5 +1,6 @@
 ## Table of content
 ### For general Zeus players ###
+* [Zeus Guides](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Zeus-Guides)
 * [Tips and Tricks](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Home)
 * [Selection option](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Home)
 * [Key Assignements](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Key-Assignements)
