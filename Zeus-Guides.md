@@ -1,4 +1,6 @@
-###Basic: _Liru the Lance Corporal_'s "All you need to know about being a Zeus":
+
+
+###Basic: _Liru the Lance Corporal_'s "All you need to know about being a Zeus" (_in development_):
 [<img src="https://img.youtube.com/vi/2i_4u9Yf2aE/0.jpg" height="300">](https://www.youtube.com/playlist?list=PL3Vmm1oADjfAvgpvdxl0M2hD3lPGui5Op "All you need to know about being a Zeus")
 
 ###Basic: _Luetin_'s "ARES MOD – ARMA 3 Zeus Expansion":
