@@ -21,7 +21,7 @@ There are two wais to use that function:<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_selected_object = param [1,ObjNull,[ObjNull]];<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;systemChat format ["Module position: %1", _module_position];<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;systemChat format ["Selected Object: %1", _selected_object ]<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;}] call Ares_fnc_RegisterCustomModule;<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;}] call [Ares_fnc_RegisterCustomModule](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/%40AresModAchillesExpansion/addons/functions_f_ares/common/fn_RegisterCustomModule.sqf);<br>
 > };<br>
 
 2) Execute [`Ares_fnc_RegisterCustomModule`](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/%40AresModAchillesExpansion/addons/functions_f_ares/common/fn_RegisterCustomModule.sqf) with the [[Execute Code]] module.
@@ -36,7 +36,7 @@ A template to integrate the [Selection Option] is presented below:
 > &nbsp;&nbsp;&nbsp;&nbsp; <br>
 > &nbsp;&nbsp;&nbsp;&nbsp;if (isNull _selected_object) then<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;{<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_selected_objects = ["objects"] call Achilles_fnc_SelectUnits;<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_selected_objects = ["objects"] call [Achilles_fnc_SelectUnits](https://github.com/oOKexOo/AresModAchillesExpansion/blob/master/%40AresModAchillesExpansion/addons/ui_f/functions/common/fn_SelectUnits.sqf);<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;} else<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;{<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_selected_objects = [_selected_object];<br>
@@ -44,11 +44,11 @@ A template to integrate the [Selection Option] is presented below:
 > &nbsp;&nbsp;&nbsp;&nbsp;if (isNil "_selected_objects") exitWith {};<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;if (count _selected_objects == 0) exitWith <br>
 > &nbsp;&nbsp;&nbsp;&nbsp;{<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;["No object was selected!"] call Ares_fnc_ShowZeusMessage;<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;["No object was selected!"] call [Ares_fnc_ShowZeusMessage](https://github.com/oOKexOo/AresModAchillesExpansion/blob/master/%40AresModAchillesExpansion/addons/functions_f_ares/common/fn_ShowZeusMessage.sqf);<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;playSound "FD_Start_F"<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;};<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;systemChat str [_module_position, _selected_objects];<br>
-> }] call Ares_fnc_RegisterCustomModule;
+> }] call [Ares_fnc_RegisterCustomModule](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/%40AresModAchillesExpansion/addons/functions_f_ares/common/fn_RegisterCustomModule.sqf);
 
 As you see in the line with [systemChat](https://community.bistudio.com/wiki/systemChat), there are two private variables available:
 - &#95;module_position&nbsp;&nbsp;&nbsp;&nbsp;_ARRAY_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns [position AGLS](https://community.bistudio.com/wiki/Position#PositionAGLS) where the module was placed.
