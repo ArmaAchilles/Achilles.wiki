@@ -91,6 +91,6 @@ The data type of the array element depends on the Control Type:<br>
 Control Type | Data Type | Description
 --- | --- | ---
 Combo Box | _SCALAR_ | Choice index (index given by array of choices starting with 0).
-Text | _STRING_ | Retruns the text.
+Text | _STRING_ | Returns the text.
 Slider | _SCALAR_ | Returns the slider value (between 0 and 1).
 Sides | _SCALAR_ | Returns the sides index
