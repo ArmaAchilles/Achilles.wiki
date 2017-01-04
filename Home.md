@@ -4,7 +4,7 @@ The Achilles Wiki provides information about the add-on "Ares Mod - Achilles Exp
 ### For general Zeus players ###
 * [Zeus Guides](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Zeus-Guides)
 * [Tips and Tricks](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Tips-and-Tricks)
-* [Selection option](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Selection_Option)
+* [Selection option](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Selection-Option)
 * [Key Assignements](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Key-Assignements)
 * [Informative Module Icons](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Informative-Module-Icons)
 * [Ares Wiki](https://github.com/astruyk/Ares/wiki)
