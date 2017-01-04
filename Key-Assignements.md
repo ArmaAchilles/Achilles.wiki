@@ -1,7 +1,6 @@
 Note that there are build-in hotkeys for Zeus which can be looked up and changed in game.<br>
 
-![](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/ingame_controls_settings.png)
-
+![](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/ingame_controls_settings.png)<br><br>
 
 You can see all additional hotkeys comming with this add-on in the table below.
 
