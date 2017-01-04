@@ -1,3 +1,4 @@
+###Notes:
 Here are three videos which might be helpful for Zeus players.<br>
 Note that _Liru the Lance Corporal_'s video list is incomplete.<br>
 He intends to cover Ares and Achilles as well in future.<br>
