@@ -1,9 +1,8 @@
 ###Content:
-1. [Note](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Execute-Code#note)
-2. [Restricting the module](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Execute-Code#restricting-the-module)
-3. [Build-in script arguments](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Execute-Code#build-in-script-arguments)
-4. [Global Variables](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Execute-Code#build-in-script-arguments) 
-5. [Locality](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Execute-Code#locality)
+1. [Note](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Custom-Modules#note)
+2. [Register Custom Module](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Custom-Modules#register-custom-module)
+3. [Integrate Selection Option](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Execute-Code#build-in-script-arguments)
+4. [Dynamic Dialogs](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Execute-Code#build-in-script-arguments) 
 
 ###Note:
 This page is dedicated to the "Execute Code" module. This module allows you executing scripts and thus, also implementing [[Custom Modules]].
@@ -27,6 +26,6 @@ There are two wais to use that function:<br>
 
 2) Execute [`Ares_fnc_RegisterCustomModule`](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/%40AresModAchillesExpansion/addons/functions_f_ares/common/fn_RegisterCustomModule.sqf) with the [[Execute Code]] module.
 
-###Baisc Dialogs:
+###Integrate Selection Option:
 
-###Advanced Dialogs:
+###Dynamic Dialogs:
