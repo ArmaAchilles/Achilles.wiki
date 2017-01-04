@@ -1,5 +1,3 @@
-#Key Assignements
-
 Note that there are build-in hotkeys for Zeus which can be looked up and changed in game.<br>
 
 You can see all additional hotkeys comming with this add-on in the table below.
