@@ -4,6 +4,6 @@
 * [Selection option](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Selection_Option)
 * [Tips and Tricks](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Tips-and-Tricks)
 * [Zeus Guides](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Zeus-Guides)
-* [Zeus setup](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Zeus-Setup)
+* [Zeus Setup](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Zeus-Setup)
 
 
