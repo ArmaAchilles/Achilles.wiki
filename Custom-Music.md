@@ -1,7 +1,7 @@
-###Note:
-- You can add custom music in your mission which are available in the "Music" module since Achilles V.0.0.1.<br>
+###Notes:
+- You can add custom music in your mission which are available in the "Music" module.<br>
 In order to get it working properly, you have to define the "name", "duration" and "musicClass" attributes in your custom music class.<br>
-- More information about custom music in missions is available in the [BIKI](https://community.bistudio.com/wiki/Description.ext#CfgMusic).<br>
+- More information about custom music in missions is available on the [BIKI](https://community.bistudio.com/wiki/Description.ext#CfgMusic).<br>
 
 ###Example:
 > class CfgMusic<br>
