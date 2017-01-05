@@ -102,7 +102,7 @@ See example below:
 > &nbsp;&nbsp;&nbsp;&nbsp;["Text Control", "", "default text"],<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;["Slider Control", "SLIDER", "default text"],<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;["Side Control", "SIDE", 2]<br>
-> ]] call Ares_fnc_showChooseDialog;<br>
+> ]] call [Ares_fnc_showChooseDialog](https://github.com/oOKexOo/AresModAchillesExpansion/blob/master/%40AresModAchillesExpansion/addons/ui_f/functions/dynamic/fn_ShowChooseDialog.sqf);<br>
 > if (count _dialog_result == 0) exitWith {};<br>
 > <br>
 > systemChat format ["Combo Box Result: %1", _dialog_result select 0];<br>
