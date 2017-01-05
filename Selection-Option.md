@@ -5,8 +5,8 @@ In the case it is not placed on an object, the "Selection Option" gets activated
 
 Once the "Selection Option" is active, you have two choices:<br>
 
-1. Cancle with **`ESCAPE`**
-2. Select objects with your mouse cursor and submit with **`ENTER`**
+1. Cancle with **`ESCAPE`**.
+2. Select objects with your mouse cursor and submit with **`ENTER`**.
 
 Active "Selection Option" (note the instruction on top and the Advanced Hint on "Selection Option" on the right):<br><br>
 ![](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/wiki_selection_option.png?raw=true)
