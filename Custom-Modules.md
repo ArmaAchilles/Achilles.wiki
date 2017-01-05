@@ -95,7 +95,7 @@ Text | _STRING_ | Returns the text.
 Slider | _SCALAR_ | Returns the slider value (between 0 and 1).
 Sides | _SCALAR_ | Returns the sides index (0 => sideLogic; 1 => east; 2 => west; 3 => independent; 4 => civilian)
 
-Here is an example of a dialog that integrates all available control types:
+Here is an example of a dialog that integrates all available control types (except "ALLSIDE", since you can only have one sides control in your dialog at the moment):
 > _dialog_result = ["Test Dialog",<br>
 > [<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;["Combo Box Control", ["Choice 1","Choice 2"], 1],<br>
