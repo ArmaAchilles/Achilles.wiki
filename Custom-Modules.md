@@ -110,5 +110,5 @@ See example below:
 > systemChat format ["Slider Result: %1", _dialog_result select 2];<br>
 > systemChat format ["Selected Side: %1", _dialog_result select 3];
 
-Note that if the dialog is cancled, the function returns an empty array. In order to chach that case, the following line was introduced:<br>
+Note that if the dialog is cancled, the function returns an empty array. In order to catch that case, the following line was introduced:<br>
 > if (count _dialog_result == 0) exitWith {};
