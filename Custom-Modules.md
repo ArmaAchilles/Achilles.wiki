@@ -94,3 +94,21 @@ Combo Box | _SCALAR_ | Choice index (index given by array of choices starting wi
 Text | _STRING_ | Returns the text.
 Slider | _SCALAR_ | Returns the slider value (between 0 and 1).
 Sides | _SCALAR_ | Returns the sides index (0 => sideLogic; 1 => east; 2 => west; 3 => independent; 4 => civilian)
+
+See example below:
+> _dialog_result = ["Test Dialog",<br>
+> [<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;["Combo Box Control", ["Choice 1","Choice 2"], 1],<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;["Text Control", "", "default text"],<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;["Slider Control", "SLIDER", "default text"],<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;["Side Control", "SIDE", 2]<br>
+> ]] call Ares_fnc_showChooseDialog;<br>
+> if (count _dialog_result == 0) exitWith {};<br>
+> <br>
+> systemChat format ["Combo Box Result: %1", _dialog_result select 0];<br>
+> systemChat format ["Typed Text: %1", _dialog_result select 1];<br>
+> systemChat format ["Slider Result: %1", _dialog_result select 2];<br>
+> systemChat format ["Selected Side: %1", _dialog_result select 3];
+
+Note that if the dialog is cancled, the function returns an empty array. In order to chach that case, the following line was introduced:<br>
+> if (count _dialog_result == 0) exitWith {};
