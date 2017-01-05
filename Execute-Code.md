@@ -21,7 +21,7 @@ You can either execute that line with the “Execute Code” module yourself or 
 >&nbsp;&nbsp;&nbsp;&nbsp;[missionNamespace](https://community.bistudio.com/wiki/missionNamespace) [setVariable](https://community.bistudio.com/wiki/setVariable) ['Ares_Allow_Zeus_To_Execute_Code', false];<br>
 >};<br>
 
-Note that the module will be still available for admins.
+Note that the module will be still available for admins (since V.0.0.5).
 
 ###Build-in script arguments:
 There are two arguments available for your script:
