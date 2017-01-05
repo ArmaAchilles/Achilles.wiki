@@ -112,3 +112,6 @@ See example below:
 
 Note that if the dialog is cancled, the function returns an empty array. In order to catch that case, the following line was introduced:<br>
 > if (count _dialog_result == 0) exitWith {};
+
+<br>You should get the same result as below:<br><br>
+![](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/wiki_dynamic_dialog.png?raw=true)
