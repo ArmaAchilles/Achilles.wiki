@@ -11,6 +11,7 @@ The Achilles Wiki provides information about the add-on "Ares Mod - Achilles Exp
 
 ### For Zeus players in general
 * [About the Add-on](https://forums.bistudio.com/topic/191113-ares-mod-achilles-expansion/)
+* [Recommended Add-ons](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Recommended-Addons)
 * [Zeus Guides](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Zeus-Guides)
 * [Tips and Tricks](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Tips-and-Tricks)
 * [Selection Option](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Selection-Option)
