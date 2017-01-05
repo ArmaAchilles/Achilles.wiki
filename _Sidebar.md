@@ -8,6 +8,7 @@
 * [FAQ](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/FAQ)
 * [Informative Module Icons](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Informative-Module-Icons)
 * [Key Assignements](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Key-Assignements)
+* [Recommended Add-ons](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Recommended-Addons)
 * [Restrict Code Execute](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Execute-Code)
 * [Selection Option](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Selection-Option)
 * [Tips and Tricks](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Tips-and-Tricks)
