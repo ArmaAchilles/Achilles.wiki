@@ -1,16 +1,16 @@
-###Content:
-1. [Note](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Custom-Modules#note)
-2. [Register Custom Module](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Custom-Modules#register-custom-module)
+###Contents:
+1. [Notes](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Custom-Modules#notes)
+2. [Register Custom Modules](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Custom-Modules#register-custom-modules)
 3. [Integrate Selection Option](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Custom-Modules#integrate-selection-option)
 4. [Dynamic Dialogs](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Custom-Modules#dynamic-dialogs) 
 
-###Note:
-This page is dedicated to how to register custom module. In addition, you can find here some useful functions for your module script.
+###Notes:
+This page is dedicated to how to register custom modules. In addition, you can find here some useful functions for your module script.
 
-###Register Custom Module:
+###Register Custom Modules:
 As in Ares you can define your own custom modules. The function to register custom modules is [`Ares_fnc_RegisterCustomModule`](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/%40AresModAchillesExpansion/addons/functions_f_ares/common/fn_RegisterCustomModule.sqf).<br>
 The function takes three arguments:
-- &#95;this select 0&nbsp;&nbsp;&nbsp;&nbsp;_STRING_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Module Category Name (If the name already exists, the modul will be appended to that category)
+- &#95;this select 0&nbsp;&nbsp;&nbsp;&nbsp;_STRING_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Module Category Name (If the category already exists, the modul will be appended to that category)
 - &#95;this select 1&nbsp;&nbsp;&nbsp;&nbsp;_STRING_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Module Name (If the module already exists, the old module gets overridden).
 - &#95;this select 2&nbsp;&nbsp;&nbsp;&nbsp;_CODE_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Code that is executed when the module is placed.<br>
 
@@ -36,7 +36,7 @@ There are two ways to integrate that function:<br>
 2) Execute [`Ares_fnc_RegisterCustomModule`](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/%40AresModAchillesExpansion/addons/functions_f_ares/common/fn_RegisterCustomModule.sqf) with the [[Execute Code]] module.
 
 ###Integrate Selection Option:
-A template to integrate the [Selection Option] is presented below:
+A template to integrate the [Selection Option](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Selection-Option) is presented below:
 > ["My Category", "My Module",<br>
 > {<br>
 > &nbsp;&nbsp;&nbsp;&nbsp; private "_selected_objects";
@@ -86,7 +86,7 @@ Sides | _i = 1 | _STRING_ | String has to be "ALLSIDE" (include [sideLogic](http
      | _i = 2 | _SCALAR_ | (optional) Default side (0 => sideLogic; 1 => east; 2 => west; 3 => independent; 4 => civilian)<br>
 
 The function returns an array which contains all the choices in the order the GUI choice elements were given.
-The data type of the array element depends on the Control Type:<br>
+The data type of the array element depends on the control type:<br>
 
 Control Type | Data Type | Description
 --- | --- | ---
@@ -95,7 +95,7 @@ Text | _STRING_ | Returns the text.
 Slider | _SCALAR_ | Returns the slider value (between 0 and 1).
 Sides | _SCALAR_ | Returns the sides index (0 => sideLogic; 1 => east; 2 => west; 3 => independent; 4 => civilian)
 
-See example below:
+Here is an example of a dialog that integrates all available control types:
 > _dialog_result = ["Test Dialog",<br>
 > [<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;["Combo Box Control", ["Choice 1","Choice 2"], 1],<br>
