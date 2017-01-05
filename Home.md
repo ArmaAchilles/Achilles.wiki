@@ -3,7 +3,7 @@
 2. [For general Zeus players](https://github.com/oOKexOo/AresModAchillesExpansion/wiki#for-general-zeus-players)
 3. [Scripting as Zeus players](https://github.com/oOKexOo/AresModAchillesExpansion/wiki#scripting-as-zeus-players)
 4. [For mission designers and server hosters](https://github.com/oOKexOo/AresModAchillesExpansion/wiki#for-mission-designers-and-server-hosters)
-5. [For add-on creators](https://github.com/oOKexOo/AresModAchillesExpansion/wiki#for-add-on-creators)
+5. [For unit and vehicle add-on creators](https://github.com/oOKexOo/AresModAchillesExpansion/wiki#for-unit-and-vehicle-add-on-creators)
 6. [FAQ](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/FAQ)
 
 ### Note:
