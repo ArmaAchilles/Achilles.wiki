@@ -19,4 +19,4 @@ Hotkey | Description
 **`LEFT CTRL`**<br> + **`LEFT SHIFT`**<br> + **`V`** | Paste deep copied units at the mouse location.
 Countermeasure key | Force current selected unit to throw smoke / to pop smoke / to drop flares if available.
 **`LEFT CTRL`**<br> + **`G`** | Group selected advanced compsition.
-**`LEFT CTRL`**<br> + **`LEFT SHIFT`**<br> + **`G`** | Ungroup selected advenced composition.	
+**`LEFT CTRL`**<br> + **`LEFT SHIFT`**<br> + **`G`** | Ungroup selected advanced composition.	
