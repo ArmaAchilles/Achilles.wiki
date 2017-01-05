@@ -1,4 +1,4 @@
-###Content:
+###Contents:
 - [Where can I ask questions about the add-on?](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/FAQ#where-can-i-ask-questions-about-the-add-on)
 - [Why can't I run Ares and Ares Mod - Achilles Expansion at the same time?](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/FAQ#why-cant-i-run-ares-and-ares-mod---achilles-expansion-at-the-same-time)
 
