@@ -14,7 +14,7 @@ You can see all additional hotkeys comming with this add-on in the table below.
 Hotkey | Description
 --- | ---
 **`LEFT CTRL`**<br> + 2x **`LMB`** | ... on a unit icon in order to remote control the unit.
-**`LEFT SHIFT`**<br> + **`G`** | Forces passengers (including players) of the current selected vehicle to eject (para drop for aircrafts).
+**`LEFT SHIFT`**<br> + **`G`** or **`V`** (since V.0.0.5) | Forces passengers (including players) of the current selected vehicle to eject (para drop for aircrafts).
 **`LEFT CTRL`**<br> + **`LEFT SHIFT`**<br> + **`C`** | Deep copy current selected units.
 **`LEFT CTRL`**<br> + **`LEFT SHIFT`**<br> + **`V`** | Paste deep copied units at the mouse location.
 Countermeasure key | Force current selected unit to throw smoke / to pop smoke / to drop flares if available.
