@@ -1,1 +1,2 @@
-[Discuss Topic](http://steamcommunity.com/sharedfiles/filedetails/discussions/723217262)
+Ares Mod - Achilles Expansion<br>
+[Discuss topic](http://steamcommunity.com/sharedfiles/filedetails/discussions/723217262) | [BIS forum](https://forums.bistudio.com/topic/191113-ares-mod-achilles-expansion/) | [Create issue ticket](https://github.com/oOKexOo/AresModAchillesExpansion/issues)
