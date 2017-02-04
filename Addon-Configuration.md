@@ -4,6 +4,8 @@
 3. [Curator Vision Modes](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Addon-Configuration#Curator-Vision-Modes)
 4. [Modules Interface](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Addon-Configuration#Modules-Interface)
 
+###Notes:
+In this entry, you find all about possible configurations, except [key bindings](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Key-Assignements).
 
 ###How to find:
 1) Get to the in-game escape menu.<br>
