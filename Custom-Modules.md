@@ -39,9 +39,8 @@ There are two ways to integrate that function:<br>
 A template to integrate the [Selection Option](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Selection-Option) is presented below:
 > ["My Category", "My Module",<br>
 > {<br>
-> &nbsp;&nbsp;&nbsp;&nbsp; private "_selected_objects";
-> &nbsp;&nbsp;&nbsp;&nbsp; _module_position = param [0,[0,0,0],&#91;&#91;&#93;&#93;];<br>
-> &nbsp;&nbsp;&nbsp;&nbsp; _selected_object = param [1,ObjNull,[ObjNull]];<br>
+> &nbsp;&nbsp;&nbsp;&nbsp; private _module_position = param [0,[0,0,0],&#91;&#91;&#93;&#93;];<br>
+> &nbsp;&nbsp;&nbsp;&nbsp; private _selected_object = param [1,ObjNull,[ObjNull]];<br>
 > &nbsp;&nbsp;&nbsp;&nbsp; <br>
 > &nbsp;&nbsp;&nbsp;&nbsp;if (isNull _selected_object) then<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;{<br>
