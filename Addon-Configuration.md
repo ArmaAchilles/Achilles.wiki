@@ -21,4 +21,4 @@ Achilles allows you to specify which vision modes you want to have.<br>
 The vision modes can be toggled with the "Toggle Vision Mode" key specfied in the [vanilla key assignments](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Key-Assignements#vanilla-key-assignments).<br>
 
 ###Modules Interface:
-Specifications for the Zeus module tree:<br>
+Options for the Zeus module tree.<br>
