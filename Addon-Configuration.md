@@ -1,8 +1,8 @@
 ###Contents:
-1. [How to find](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Addon-Configuration#How-to-find)
-2. [Available Factions](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Addon-Configuration#Available-Factions)
-3. [Curator Vision Modes](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Addon-Configuration#Curator-Vision-Modes)
-4. [Modules Interface](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Addon-Configuration#Modules-Interface)
+1. [How to find](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Addon-Configuration#how-to-find)
+2. [Available Factions](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Addon-Configuration#available-factions)
+3. [Curator Vision Modes](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Addon-Configuration#curator-vision-modes)
+4. [Modules Interface](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Addon-Configuration#modules-interface)
 
 ###Notes:
 In this entry, you find all about possible configurations, except [key bindings](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Key-Assignements).
