@@ -99,7 +99,7 @@ Here is an example of a dialog that integrates all available control types (exce
 > [<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;["Combo Box Control", ["Choice 1","Choice 2"], 1],<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;["Text Control", "", "default text"],<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;["Slider Control", "SLIDER", "default text"],<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;["Slider Control", "SLIDER", 1],<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;["Side Control", "SIDE", 2]<br>
 > ]] call [Ares_fnc_showChooseDialog](https://github.com/oOKexOo/AresModAchillesExpansion/blob/master/%40AresModAchillesExpansion/addons/ui_f/functions/dynamic/fn_ShowChooseDialog.sqf);<br>
 > if (count _dialog_result == 0) exitWith {};<br>
