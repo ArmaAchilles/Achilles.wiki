@@ -1,6 +1,6 @@
 ###Contents:
-1. [Advanced Weather Change Module](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Using-ACE3#Advanced-Weather-Change-Modul)
-2. [Features enabled by ACE3](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Using-ACE3#Features-enabled-by-ACE3)
+1. [Advanced Weather Change Module](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Using-ACE3#advanced-weather-change-modul)
+2. [Features enabled by ACE3](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Using-ACE3#features-enabled-by-ace3)
 
 ###Notes:
 Everything related to [ACE3](https://steamcommunity.com/sharedfiles/filedetails/?id=463939057) in combination with Achilles.
