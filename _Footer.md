@@ -1,2 +1,2 @@
 Ares Mod - Achilles Expansion<br>
-[Discuss topic](http://steamcommunity.com/workshop/filedetails/discussion/723217262/135508031954023055/) | [BIS forum](https://forums.bistudio.com/topic/191113-ares-mod-achilles-expansion/) | [Create issue ticket](https://github.com/oOKexOo/AresModAchillesExpansion/issues)
+[Discuss topic](http://steamcommunity.com/workshop/filedetails/discussion/723217262/) | [BIS forum](https://forums.bistudio.com/topic/191113-ares-mod-achilles-expansion/) | [Create issue ticket](https://github.com/oOKexOo/AresModAchillesExpansion/issues)
