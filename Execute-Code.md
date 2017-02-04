@@ -14,7 +14,7 @@ If you do not want to enable the module for anyone, you can block the module wit
 
 >[missionNamespace](https://community.bistudio.com/wiki/missionNamespace) [setVariable](https://community.bistudio.com/wiki/setVariable) ['Ares_Allow_Zeus_To_Execute_Code', false, true];
 
-You can either execute that line with the “Execute Code” module yourself or by adding the line below in your [init.sqf](https://community.bistudio.com/wiki/Event_Scripts) in the mission folder:
+You can either execute that line with the “Execute Code” module yourself or add the line below in your [init.sqf](https://community.bistudio.com/wiki/Event_Scripts) in the mission folder:
 
 >If (local player) then<br>
 >{<br>
