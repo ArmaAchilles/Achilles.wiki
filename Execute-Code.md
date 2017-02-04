@@ -25,7 +25,7 @@ Note that the module will still be available for admins (since V.0.0.5).
 
 ###Build-in script arguments:
 There are two arguments available for your script:
-- &#95;this select 0&nbsp;&nbsp;&nbsp;&nbsp;ARRAY&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns [position AGLS](https://community.bistudio.com/wiki/Position#PositionAGLS) where the module was placed.
+- &#95;this select 0&nbsp;&nbsp;&nbsp;&nbsp;_ARRAY_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns [position AGLS](https://community.bistudio.com/wiki/Position#PositionAGLS) where the module was placed.
 - &#95;this select 1&nbsp;&nbsp;&nbsp;&nbsp;_OBJECT_&nbsp;&nbsp;&nbsp;&nbsp;Returns [ObjNull](https://community.bistudio.com/wiki/objNull) or the [object](https://community.bistudio.com/wiki/Object) on which the module was placed.
 
 ###Global Variables:
