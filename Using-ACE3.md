@@ -1,2 +1,19 @@
-###Note
-Unfortunately, I haven't found a good tutorial for ACE3 & Zeus yet. Work in progress ...
+###Contents:
+1. [Advanced Weather Change Module](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Using-ACE3#Advanced-Weather-Change-Modul)
+2. [Features enabled by ACE3](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Using-ACE3#Features-enabled-by-ACE3)
+
+###Notes:
+Everything related to [ACE3](https://steamcommunity.com/sharedfiles/filedetails/?id=463939057) in combination with Achilles.
+
+###Advanced Weather Change Module:
+The "Advanced Weather Change" module does not work properly with ACE3 by default.<br>
+In order to get it working, you have to disable the ACE weather system.<br>
+This is done by placing a "Weather" module (category "ACE") in your mission in Eden editor.<br>
+You have to specify the attributes as in the example below:<br><br>
+![](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.6)/Pictures/wiki_ace_weather.png)<br><br>
+
+###Features enabled by ACE3:
+Feature|Notes
+---|---
+Fast-Roping | Does only work if ACE3 or [Advanced Rappelling (AR)](http://steamcommunity.com/sharedfiles/filedetails/?id=713709341) is present.<br> Note that AR is recommended, since the ACE3 fast-roping does not work properly for AI in MP.<br> If both add-ons are present, AR fast-roping will be used.
+Modules in category "ACE" | Modules in this category also work in vanilla, but their effects change when ACE3 is present.
