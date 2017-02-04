@@ -1,5 +1,5 @@
 ###Contents:
-1. [Vanilla key assignments](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Key-Assignements#Vanilla-key-assignments)
+1. [Vanilla key assignments](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Key-Assignements#vanilla-key-assignments)
 2. [Ares/Achilles key assignments](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Key-Assignements#aresachilles-key-assignments)
 
 
