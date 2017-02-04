@@ -4,19 +4,15 @@
 
 
 ###Vanilla key assignments:
-Note that there are vanilla hotkeys for Zeus which can be changed in the game.<br>
+Note that there are vanilla hotkeys for Zeus which can be changed.<br>
 
-![](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/ingame_controls_settings.png)<br><br>
+![](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.6)/Pictures/wiki_zeus_keybindings.png)<br><br>
 
 ###Ares/Achilles key assignments:
-You can see all additional hotkeys comming with this add-on in the table below.
+Since 0.0.5 you can assign your own key bindings for the build-in hotkey actions:<br><br>
+How to:<br>
+1) When you are in the vanilla key assignments GUI, press on "CONFIGURE ADDON".<br>
+2) Select "Ares Mod - Achilles Expansion" in the combo box "ADDON".<br>
 
-Hotkey | Description
---- | ---
-**`LEFT CTRL`**<br> + 2x **`LMB`** | ... on a unit icon in order to remote control the unit.
-**`LEFT SHIFT`**<br> + **`G`** or **`V`** (since V.0.0.5) | Forces passengers (including players) of the current selected vehicle to eject (para drop for aircrafts).
-**`LEFT CTRL`**<br> + **`LEFT SHIFT`**<br> + **`C`** | Deep copy current selected units.
-**`LEFT CTRL`**<br> + **`LEFT SHIFT`**<br> + **`V`** | Paste deep copied units at the mouse location.
-Countermeasure key | Force current selected unit to throw smoke / to pop smoke / to drop flares if available.
-**`LEFT CTRL`**<br> + **`G`** | Group selected advanced composition.
-**`LEFT CTRL`**<br> + **`LEFT SHIFT`**<br> + **`G`** | Ungroup selected advanced composition.	
+
+![](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.6)/Pictures/wiki_achilles_keybindings.png)<br><br>
