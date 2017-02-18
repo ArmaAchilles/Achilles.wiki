@@ -77,7 +77,7 @@ Control Type | _this select _i | Data Type | Description
 All Types | _i = 0 | _STRING_ | Label of the choice
 Combo Box | _i = 1 | _ARRAY_ | Array of strings corresponding to the different choices
           | _i = 2 | _SCALAR_ | (optional) Default choice (index given by array of choices starting with 0
-Text | _i = 1 | _STRING_ | Has to be an empty string "" (one-liner) or "MESSAGE" (larger box)
+Text | _i = 1 | _STRING_ | Has to be an empty string "" (one-liner) or "MESSAGE" (larger box: since 0.0.6)
      | _i = 2 | _STRING_ | (optional) Default string in the text window.
 Slider | _i = 1 | _STRING_ | String has to be "SLIDER"
      | _i = 2 | _SCALAR_ | (optional) Default slider value (between 0 and 1).
