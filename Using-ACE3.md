@@ -8,9 +8,9 @@ Everything related to [ACE3](https://steamcommunity.com/sharedfiles/filedetails/
 
 ###Advanced Weather Change Module:
 The "Advanced Weather Change" module does not work properly with ACE3 by default.<br>
-In order to get it working, you have to disable the ACE weather system.<br>
+In order to get it working, you have to disable at least alls sync parameters of the ACE weather system.<br>
 This is done by placing a "Weather" module (category "ACE") in your mission in Eden editor.<br>
-You have to specify the attributes as in the example below:<br><br>
+In the example below all paramters were disabled:<br><br>
 ![](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.6)/Pictures/wiki_ace_weather.png)<br><br>
 
 ###Features enabled by ACE3:
