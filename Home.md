@@ -10,7 +10,7 @@
 The Achilles Wiki provides information about the add-on "Ares Mod - Achilles Expansion" and about Zeus in general.
 
 ### For Zeus players in general
-* [About the Add-on (_external_)](https://forums.bistudio.com/topic/191113-ares-mod-achilles-expansion/)
+* [About the Add-on (_external link_)](https://forums.bistudio.com/topic/191113-ares-mod-achilles-expansion/)
 * [Recommended Add-ons](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Recommended-Addons)
 * [Using ACE3](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Using-ACE3)
 * [Zeus Guides](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Zeus-Guides)
@@ -19,7 +19,7 @@ The Achilles Wiki provides information about the add-on "Ares Mod - Achilles Exp
 * [Key Assignements](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Key-Assignements)
 * [Add-on Configuration](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Addon-Configuration)
 * [Informative Module Icons](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Informative-Module-Icons)
-* [Ares Wiki (_external_)](https://github.com/astruyk/Ares/wiki)
+* [Ares Wiki (_external link_)](https://github.com/astruyk/Ares/wiki)
 
 ### Scripting as Zeus player
 * [Execute Code](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Execute-Code)
