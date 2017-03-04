@@ -17,4 +17,4 @@ In the example below all paramters were disabled (at least "Sync rain", "Sync wi
 Feature|Notes
 ---|---
 Fast-Roping | Does only work if ACE3 or [Advanced Rappelling (AR)](http://steamcommunity.com/sharedfiles/filedetails/?id=713709341) is present.<br> Note that AR is recommended, since the ACE3 fast-roping does not work properly for AI in MP.<br> If both add-ons are present, AR fast-roping will be used.
-Modules in category "ACE" | Modules in this category also work in vanilla, but their effects change when ACE3 is present.
+Modules in category "ACE medical" | Modules in this category also work in vanilla, but their effects change when ACE3 is present.
