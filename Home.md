@@ -14,7 +14,7 @@ The Achilles Wiki provides information about the add-on "Ares Mod - Achilles Exp
 * [Recommended Add-ons](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Recommended-Addons)
 * [Using ACE3](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Using-ACE3)
 * [Zeus Guides](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Zeus-Guides)
-* [Tips and Tricks](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Tips-and-Tricks)
+* [~~Tips and Tricks~~](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Tips-and-Tricks)
 * [Selection Option](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Selection-Option)
 * [Key Assignements](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Key-Assignements)
 * [Add-on Configuration](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Addon-Configuration)
@@ -33,4 +33,4 @@ The Achilles Wiki provides information about the add-on "Ares Mod - Achilles Exp
 * [Using ACE3](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Using-ACE3)
 
 ### For unit and vehicle add-on creators
-* [Considerations for Reinforcement Module](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Considerations-for-Reinforcement-Module)
+* [~~Considerations for Reinforcement Module~~](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Considerations-for-Reinforcement-Module)
