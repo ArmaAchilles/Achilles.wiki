@@ -1,4 +1,4 @@
-###_Daxx_'s "Zeus Setup Tutorial Video":
+### _Daxx_'s "Zeus Setup Tutorial Video":
 [<img src="https://img.youtube.com/vi/CR264cgGfE4/0.jpg" height="300">](https://youtu.be/CR264cgGfE4 "Arma Easy Editor Trick 03 - Zeus Setup Tutorial")
 
 Notes:
