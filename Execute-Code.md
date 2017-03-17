@@ -1,14 +1,14 @@
-###Content:
+### Content:
 1. [Note](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Execute-Code#note)
 2. [Restricting the module](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Execute-Code#restricting-the-module)
 3. [Build-in script arguments](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Execute-Code#build-in-script-arguments)
 4. [Global Variables](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Execute-Code#global-variables) 
 5. [Locality](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Execute-Code#locality)
 
-###Note:
+### Note:
 This page is dedicated to the "Execute Code" module. This module allows you executing scripts and thus, also implementing [[Custom Modules]].
 
-###Restricting the module:
+### Restricting the module:
 The "Execute Code" module is very powerful for a Zeus with knowledge of scripting. With great power there also comes responsibility.<br>
 If you do not want to enable the module for anyone, you can block the module with the code below (local execution):
 
@@ -23,16 +23,16 @@ You can either execute that line with the “Execute Code” module yourself or 
 
 Note that the module will still be available for admins (since V.0.0.5).
 
-###Build-in script arguments:
+### Build-in script arguments:
 There are two arguments available for your script:
 - &#95;this select 0&nbsp;&nbsp;&nbsp;&nbsp;_ARRAY_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns [position AGLS](https://community.bistudio.com/wiki/Position#PositionAGLS) where the module was placed.
 - &#95;this select 1&nbsp;&nbsp;&nbsp;&nbsp;_OBJECT_&nbsp;&nbsp;&nbsp;&nbsp;Returns [ObjNull](https://community.bistudio.com/wiki/objNull) or the [object](https://community.bistudio.com/wiki/Object) on which the module was placed.
 
-###Global Variables:
+### Global Variables:
 You can assign a global variable to an object with the "Bind Variable to Object" module.<br>
 These variables are then available in the "Execute Code" module.
 
-###Locality:
+### Locality:
 The "mode" combo box allows specifying for which machines your script shall be executed:
 - **local**: only executes the code on your machine.
 - **server**: only executes the code on the server.
