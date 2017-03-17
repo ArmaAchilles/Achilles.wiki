@@ -13,7 +13,7 @@ This is done by placing a "Weather" module (category "ACE") in your mission in E
 In the example below all paramters were disabled (at least "Sync rain", "Sync wind" and "Sync misc" have to be):<br><br>
 ![](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.6)/Pictures/wiki_ace_weather.png)<br><br>
 
-### eatures enabled by ACE3:
+### Features enabled by ACE3:
 Feature|Notes
 ---|---
 Fast-Roping | Does only work if ACE3 or [Advanced Rappelling (AR)](http://steamcommunity.com/sharedfiles/filedetails/?id=713709341) is present.<br> Note that AR is recommended, since the ACE3 fast-roping does not work properly for AI in MP.<br> If both add-ons are present, AR fast-roping will be used.
