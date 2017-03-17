@@ -1,13 +1,13 @@
-###Contents:
+### Contents:
 1. [Notes](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Custom-Modules#notes)
 2. [Register Custom Modules](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Custom-Modules#register-custom-modules)
 3. [Integrate Selection Option](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Custom-Modules#integrate-selection-option)
 4. [Dynamic Dialogs](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Custom-Modules#dynamic-dialogs) 
 
-###Notes:
+### Notes:
 This page is dedicated to how to register custom modules. In addition, you can find here some useful functions for your module script.
 
-###Register Custom Modules:
+### Register Custom Modules:
 As in Ares you can define your own custom modules. The function to register custom modules is [`Ares_fnc_RegisterCustomModule`](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/%40AresModAchillesExpansion/addons/functions_f_ares/common/fn_RegisterCustomModule.sqf).<br>
 The function takes three arguments:
 - &#95;this select 0&nbsp;&nbsp;&nbsp;&nbsp;_STRING_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Module Category Name (If the category already exists, the modul will be appended to that category)
@@ -35,7 +35,7 @@ There are two ways to integrate that function:<br>
 
 2) Execute [`Ares_fnc_RegisterCustomModule`](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/%40AresModAchillesExpansion/addons/functions_f_ares/common/fn_RegisterCustomModule.sqf) with the [[Execute Code]] module.
 
-###Integrate Selection Option:
+### Integrate Selection Option:
 A template to integrate the [Selection Option](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Selection-Option) is presented below:
 > ["My Category", "My Module",<br>
 > {<br>
@@ -62,7 +62,7 @@ As you see in the line with [systemChat](https://community.bistudio.com/wiki/sys
 - &#95;module_position&nbsp;&nbsp;&nbsp;&nbsp;_ARRAY_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns [position AGLS](https://community.bistudio.com/wiki/Position#PositionAGLS) where the module was placed.
 - &#95;selected_object&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ARRAY_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Array of selected [objects](https://community.bistudio.com/wiki/Object).
 
-###Dynamic Dialogs:
+### Dynamic Dialogs:
 A good module needs a GUI. For this purpose Ares provides a dynamic dialog which is extended in Achilles.<br>
 The function to create dynamic dialogs is [`Ares_fnc_ShowChooseDialog`](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/%40AresModAchillesExpansion/addons/ui_f/functions/dynamic/fn_ShowChooseDialog.sqf).<br>
 The function takes two to three arguments:
