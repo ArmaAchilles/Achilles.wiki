@@ -2,7 +2,7 @@
 1. [Notes](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Zeus-Guides#notes)
 2. [Basic: _Liru the Lance Corporal_'s "All you need to know about being a Zeus"](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Zeus-Guides#basic-liru-the-lance-corporals-all-you-need-to-know-about-being-a-zeus)
 3. [Basic: _Luetin_'s "ARES MOD – ARMA 3 Zeus Expansion"](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Zeus-Guides#basic-luetins-ares-mod--arma-3-zeus-expansion)
-4. [Advanced: _Kex_'s "Ares Mod - Achilles Expansion: Tutorial Series"]()
+4. [Advanced: _Kex_'s "Ares Mod - Achilles Expansion: Tutorial Series"](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Zeus-Guides#advanced-kexs-ares-mod---achilles-expansion-tutorial-series)
 5. [Advanced: _Luetin_'s "ZEUS Players Guide [The rationale of Zeus play]"](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Zeus-Guides#advanced-luetins-zeus-players-guide-the-rationale-of-zeus-play)
 
 ### Notes:
