@@ -5,7 +5,7 @@
 4. [Dynamic Dialogs](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Custom-Modules#dynamic-dialogs) 
 
 ### Notes:
-This page is dedicated to how to register custom modules. In addition, you can find here some useful functions for your module script.
+This page is dedicated to how to register custom modules. You can furthermore find here some useful functions for your module script.
 
 ### Register Custom Modules:
 As in Ares you can define your own custom modules. The function to register custom modules is [`Ares_fnc_RegisterCustomModule`](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/%40AresModAchillesExpansion/addons/functions_f_ares/common/fn_RegisterCustomModule.sqf).<br>
@@ -14,11 +14,11 @@ The function takes three arguments:
 - &#95;this select 1&nbsp;&nbsp;&nbsp;&nbsp;_STRING_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Module Name (If the module already exists, the old module gets overridden).
 - &#95;this select 2&nbsp;&nbsp;&nbsp;&nbsp;_CODE_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Code that is executed when the module is placed.<br>
 
-There are two arguments available for your script:
+There are two arguments available for your code:
 - &#95;this select 0&nbsp;&nbsp;&nbsp;&nbsp;_ARRAY_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns [position AGLS](https://community.bistudio.com/wiki/Position#PositionAGLS) where the module was placed.
 - &#95;this select 1&nbsp;&nbsp;&nbsp;&nbsp;_OBJECT_&nbsp;&nbsp;&nbsp;&nbsp;Returns [ObjNull](https://community.bistudio.com/wiki/objNull) or the [object](https://community.bistudio.com/wiki/Object) on which the module was placed.<br>
 
-There are two ways to integrate that function:<br>
+There are two ways to integrate that [`Ares_fnc_RegisterCustomModule`](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/%40AresModAchillesExpansion/addons/functions_f_ares/common/fn_RegisterCustomModule.sqf):<br>
 
 1) You can define a custom module in the mission. As an example you can place the code below in the [init.sqf](https://community.bistudio.com/wiki/Event_Scripts) of your mission:
 
