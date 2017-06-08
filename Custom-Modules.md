@@ -20,11 +20,12 @@ There are two arguments available for your code:
 
 There are two ways to integrate [`Ares_fnc_RegisterCustomModule`](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/%40AresModAchillesExpansion/addons/functions_f_ares/common/fn_RegisterCustomModule.sqf):<br>
 
-1) You can define a custom module in the mission. As an example you can place the code below in the [init.sqf](https://community.bistudio.com/wiki/Event_Scripts) of your mission:
+1) You can define a custom module in the mission. As an example you can place the code below in the [initPlayerLocal.sqf](https://community.bistudio.com/wiki/Event_Scripts) of your mission:
 
-> if (local player and (isClass (configFile >> "CfgPatches" >> "achilles_modules_f_achilles"))) then<br>
+> if (not isNull getAssignedCuratorLogic player and {isClass (configFile >> "CfgPatches" >> "achilles_modules_f_achilles")}) then<br>
 > {<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;// waitUntil{missionnamespace getvariable ["BIS_moduleMPTypeGameMaster_init", false] and {not isNil "ares_category_list"}};
+> &nbsp;&nbsp;&nbsp;&nbsp;// Note that the line below has to be uncommented if your mission is a Zeus Game Master mission.<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;// waitUntil {missionnamespace getvariable ["BIS_moduleMPTypeGameMaster_init", false] and {not isNil "ares_category_list"}};
 > &nbsp;&nbsp;&nbsp;&nbsp;["My Category", "My Module",<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;{<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_module_position = param [0,[0,0,0],&#91;&#91;&#93;&#93;];<br>
@@ -50,8 +51,10 @@ A template to integrate the [Selection Option](https://github.com/oOKexOo/AresMo
 > &nbsp;&nbsp;&nbsp;&nbsp;{<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_selected_objects = [_selected_object];<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;};<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;// if selection option was cancled<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;if (isNil "_selected_objects") exitWith {};<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;if (count _selected_objects == 0) exitWith <br>
+> &nbsp;&nbsp;&nbsp;&nbsp;// if selection is empty<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;if (count _selected_objects == 0) exitWith<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;{<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;["No object was selected!"] call [Ares_fnc_ShowZeusMessage](https://github.com/oOKexOo/AresModAchillesExpansion/blob/master/%40AresModAchillesExpansion/addons/functions_f_ares/common/fn_ShowZeusMessage.sqf);<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;playSound "FD_Start_F"<br>
@@ -71,7 +74,7 @@ The function takes two to three arguments:
 - &#95;this select 1&nbsp;&nbsp;&nbsp;&nbsp;_ARRAY_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Array of arrays (see below)
 - &#95;this select 2&nbsp;&nbsp;&nbsp;&nbsp;_STRING_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(optional) Name of a custom function that gets executed when the dialog is opened, closed and when the value of a combo box was changed.<br>
 
-The array of arrays can have different structures. One array corresponds to one GUI choice element.
+The array of arrays can have different structures. One array corresponds to one GUI choice element. Note that the structure determines the type of the control.
 
 Control Type | _this select _i | Data Type | Description
 --- | --- | --- | ---
@@ -94,9 +97,11 @@ Control Type | Data Type | Description
 Combo Box | _SCALAR_ | Choice index (index given by array of choices starting with 0).
 Text | _STRING_ | Returns the text.
 Slider | _SCALAR_ | Returns the slider value (between 0 and 1).
-Sides | _SCALAR_ | Returns the sides index (0 => sideLogic; 1 => east; 2 => west; 3 => independent; 4 => civilian)
+*Sides | _SCALAR_ | Value mapping: 0 => sideLogic; 1 => east; 2 => west; 3 => independent; 4 => civilian. The values correspond to "side ID" + 1 (except for sideLogic); also see [BIS_fnc_sideType](https://community.bistudio.com/wiki/BIS_fnc_sideType) and [BIS_fnc_sideName](https://community.bistudio.com/wiki/BIS_fnc_sideName).
 
-Here is an example of a dialog that integrates all available control types (except "ALLSIDE", since you can only have one sides control in your dialog at the moment):
+*Note that currently only a single "sides" control is supported per dialog. 
+
+Here is an example of a dialog that integrates several available control types:
 > _dialog_result = ["Test Dialog",<br>
 > [<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;["Combo Box Control", ["Choice 1","Choice 2"], 1],<br>
