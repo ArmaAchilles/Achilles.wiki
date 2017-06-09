@@ -25,7 +25,7 @@ There are two ways to integrate [`Ares_fnc_RegisterCustomModule`](https://github
 > if (not isNull getAssignedCuratorLogic player and {isClass (configFile >> "CfgPatches" >> "achilles_modules_f_achilles")}) then<br>
 > {<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;// Note that the line below has to be uncommented if your mission is a Zeus Game Master mission.<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;// waitUntil {missionnamespace getvariable ["BIS_moduleMPTypeGameMaster_init", false] and {not isNil "ares_category_list"}};
+> &nbsp;&nbsp;&nbsp;&nbsp;// waitUntil {missionnamespace getvariable ["BIS_moduleMPTypeGameMaster_init", false] and {not isNil "ares_category_list"}};<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;["My Category", "My Module",<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;{<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_module_position = param [0,[0,0,0],&#91;&#91;&#93;&#93;];<br>
