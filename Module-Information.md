@@ -1,0 +1,22 @@
+### Contents:
+1. 
+
+### Create IED Module
+The Create IED module has to be placed upon either on any kind of object as long as its not occupied by a player. You can also place the module upon a vehicle that is occupied by AI and create a vehicle-born IED.
+
+****Setting Explanation
+Explosion Size - Self-explanatory
+Explosion Effect - Self-explanatory
+
+Can be Disarmed - If selected to yes then there is a disarm action on the object. If the Curator has ACE 3 Explosives loaded then an ACE 3 Defusal kit is required to show the disarming action.
+
+Disarm Time - If can be disarmed is set to yes then you can set the disarm action length.
+
+Activation Type - _Manual_ (IED will only detonate if on the object you press End or the object is destroyed),
+_Proximity_ (will detonate if the activation side matches and the unit is in the set activation distance and if the unit's speed is over slow prone movement),
+_Radio_ (Same as Proximity but doesn't care about the unit's speed).
+
+Is Jammable - If set to yes then the IED can be jammed if a vehicle has been equipped with a IED jammer.
+
+Activation Distance - Self-explanatory
+Activation Side - Self-explanatory
