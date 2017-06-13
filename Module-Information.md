@@ -1,5 +1,5 @@
 ### Contents:
-1. [Create IED Module](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Module-Information)
+1. [Create IED Module](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Module-Information#create-ied-module)
 
 ### Create IED Module
 The Create IED module has to be placed upon either on any kind of object as long as its not occupied by a player. You can also place the module upon a vehicle that is occupied by AI and create a vehicle-born IED.
