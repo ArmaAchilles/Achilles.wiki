@@ -19,6 +19,7 @@ The Achilles Wiki provides information about the add-on "Ares Mod - Achilles Exp
 * [Key Assignements](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Key-Assignements)
 * [Add-on Configuration](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Addon-Configuration)
 * [Informative Module Icons](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Informative-Module-Icons)
+* [Module Information](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Module-Information)
 * [Ares Wiki (_external link_)](https://github.com/astruyk/Ares/wiki)
 
 ### Scripting as Zeus player
