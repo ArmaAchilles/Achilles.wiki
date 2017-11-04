@@ -4,7 +4,8 @@
 3. [Scripting as Zeus player](https://github.com/oOKexOo/AresModAchillesExpansion/wiki#scripting-as-zeus-player)
 4. [For mission designers and server hosters](https://github.com/oOKexOo/AresModAchillesExpansion/wiki#for-mission-designers-and-server-hosters)
 5. [For unit and vehicle add-on creators](https://github.com/oOKexOo/AresModAchillesExpansion/wiki#for-unit-and-vehicle-add-on-creators)
-6. [FAQ](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/FAQ)
+6. [Issue Template](https://github.com/ArmaAchilles/AresModAchillesExpansion/wiki/IssueTemplate)
+7. [FAQ](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/FAQ)
 
 ### Notes:
 The Achilles Wiki provides information about the add-on "Ares Mod - Achilles Expansion" and about Zeus in general.
