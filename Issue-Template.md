@@ -8,9 +8,11 @@
 Here, you will find all the information about the Issue Template, how to see it, get all the required information and some exceptions about the template.
 
 ### The Template:
-So what is the template? It is a template where _you_ should fill out all the fields without excluding anything, for example, modifications. You can find the template [here](https://github.com/ArmaAchilles/AresModAchillesExpansion/blob/(0.1.0)/.github/ISSUE_TEMPLATE.md).  
-It will auto insert into your issue when you are creating it.  
+So what is the template? It is a template where _you_ should fill out all the fields without excluding anything, for example, modifications. You can find the template [here](https://github.com/ArmaAchilles/AresModAchillesExpansion/blob/(0.1.0)/.github/ISSUE_TEMPLATE.md). It will auto insert into your issue when you are creating it.  
+
 Our issue template is a derivative from the [ACE3 Team](https://github.com/acemod/ACE3) one. Thank you!  
+
+Also, from `0.1.0` and above, in the Addon Options menu, do enable Debug Output for Achilles.
   
 When creating the issue, please do keep all the original formatting.
 
