@@ -35,12 +35,12 @@ You will need **all** of this information:
 2. Find the executable of Arma 3 - _arma3.exe_ or _arma3_x64.exe_;
 3. Right-click and open the Properties window;
 4. Select the Details page;
-5. Find the File version tab and write the version number down - we only need the **three** digits, e.g. `1.76`.
+5. Find the File version tab and write the version number down - we only need the **three** digits, e.g. `1.76`.  
 ![File version window](https://i.imgur.com/i9QrNjQ.png)
 
 **How to find your CBA version:**
 1. Open the CBA folder (instructions above) and find the _mod.cpp_ file;
-2. Find the version number in the _name_ property and write down the version number, e.g. `3.4.1`.
+2. Find the version number in the _name_ property and write down the version number, e.g. `3.4.1`.  
 ![CBA version](https://i.imgur.com/67VITBR.png)
 
 **How to find Ares Mod - Achilles Expansion version:**
