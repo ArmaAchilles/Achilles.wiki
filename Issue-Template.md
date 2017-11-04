@@ -2,7 +2,7 @@
 1. [Notes](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Issue-Template#notes)
 2. [The Template itself](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Issue-Template#the-template)
 3. [Getting all the information](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Issue-Template#getting-all-the-information)
-4. [Exceptions](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Issue-Template#available-factions)
+4. [Exceptions](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Issue-Template#exceptions)
 
 ### Notes:
 Here, you will find all the information about the Issue Template, how to see it, get all the required information and some exceptions about the template.
