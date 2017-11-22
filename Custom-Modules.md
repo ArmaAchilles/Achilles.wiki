@@ -18,49 +18,58 @@ There are two arguments available for your code:
 - &#95;this select 0&nbsp;&nbsp;&nbsp;&nbsp;_ARRAY_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns [position AGLS](https://community.bistudio.com/wiki/Position#PositionAGLS) where the module was placed.
 - &#95;this select 1&nbsp;&nbsp;&nbsp;&nbsp;_OBJECT_&nbsp;&nbsp;&nbsp;&nbsp;Returns [ObjNull](https://community.bistudio.com/wiki/objNull) or the [object](https://community.bistudio.com/wiki/Object) on which the module was placed.<br>
 
-There are two ways to integrate [`Ares_fnc_RegisterCustomModule`](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/%40AresModAchillesExpansion/addons/functions_f_ares/common/fn_RegisterCustomModule.sqf):<br>
+There are two ways to integrate [`Ares_fnc_RegisterCustomModule`](https://github.com/oOKexOo/AresModAchillesExpansion/blob/master/%40AresModAchillesExpansion/addons/functions_f_ares/common/fn_RegisterCustomModule.sqf):<br>
 
 1) You can define a custom module in the mission. As an example you can place the code below in the [initPlayerLocal.sqf](https://community.bistudio.com/wiki/Event_Scripts) of your mission:
 
-> if (not isNull getAssignedCuratorLogic player and {isClass (configFile >> "CfgPatches" >> "achilles_modules_f_achilles")}) then<br>
-> {<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;// Note that the line below has to be uncommented if your mission is a Zeus Game Master mission.<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;// waitUntil {missionnamespace getvariable ["BIS_moduleMPTypeGameMaster_init", false] and {not isNil "ares_category_list"}};<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;["My Category", "My Module",<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;{<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_module_position = param [0,[0,0,0],&#91;&#91;&#93;&#93;];<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_selected_object = param [1,ObjNull,[ObjNull]];<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;systemChat format ["Module position: %1", _module_position];<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;systemChat format ["Selected Object: %1", _selected_object ]<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;}] call [Ares_fnc_RegisterCustomModule](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/%40AresModAchillesExpansion/addons/functions_f_ares/common/fn_RegisterCustomModule.sqf);<br>
-> };<br>
+```sqf
+if (!isNull (getAssignedCuratorLogic player) && {isClass (configFile >> "CfgPatches" >> "achilles_modules_f_achilles")}) then
+{
+	// Note that the line below has to be uncommented if your mission is a Zeus Game Master mission.
+	// waitUntil {missionnamespace getvariable ["BIS_moduleMPTypeGameMaster_init", false] and {not isNil "ares_category_list"}};
+	["Module Category", "Module Name", 
+	{
+		// Get all the passed parameters
+		params [["_position", [0,0,0], [[]], 3], ["_objectUnderCursor", objNull, [objNull]]];
 
-2) Execute [`Ares_fnc_RegisterCustomModule`](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/%40AresModAchillesExpansion/addons/functions_f_ares/common/fn_RegisterCustomModule.sqf) with the [[Execute Code]] module.
+		// Log the parameters
+		systemChat str _position;
+		systemChat str _objectUnderCursor;
+	}] call Ares_fnc_RegisterCustomModule;
+}
+```
+
+2) Execute [`Ares_fnc_RegisterCustomModule`](https://github.com/oOKexOo/AresModAchillesExpansion/blob/master/%40AresModAchillesExpansion/addons/functions_f_ares/common/fn_RegisterCustomModule.sqf) with the [[Execute Code]] module.
 
 ### Integrate Selection Option:
 A template to integrate the [Selection Option](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Selection-Option) is presented below:
-> ["My Category", "My Module",<br>
-> {<br>
-> &nbsp;&nbsp;&nbsp;&nbsp; private _module_position = param [0,[0,0,0],&#91;&#91;&#93;&#93;];<br>
-> &nbsp;&nbsp;&nbsp;&nbsp; private _selected_object = param [1,ObjNull,[ObjNull]];<br>
-> &nbsp;&nbsp;&nbsp;&nbsp; <br>
-> &nbsp;&nbsp;&nbsp;&nbsp;if (isNull _selected_object) then<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;{<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_selected_objects = ["objects"] call [Achilles_fnc_SelectUnits](https://github.com/oOKexOo/AresModAchillesExpansion/blob/master/%40AresModAchillesExpansion/addons/ui_f/functions/common/fn_SelectUnits.sqf);<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;} else<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;{<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_selected_objects = [_selected_object];<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;};<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;// if selection option was cancled<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;if (isNil "_selected_objects") exitWith {};<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;// if selection is empty<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;if (count _selected_objects == 0) exitWith<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;{<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;["No object was selected!"] call [Ares_fnc_ShowZeusMessage](https://github.com/oOKexOo/AresModAchillesExpansion/blob/master/%40AresModAchillesExpansion/addons/functions_f_ares/common/fn_ShowZeusMessage.sqf);<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;playSound "FD_Start_F"<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;};<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;systemChat str [_module_position, _selected_objects];<br>
-> }] call [Ares_fnc_RegisterCustomModule](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/%40AresModAchillesExpansion/addons/functions_f_ares/common/fn_RegisterCustomModule.sqf);
+```sqf
+["My Category", "My Module",
+{
+	// Get all the passed parameters
+    params [["_position", [0,0,0], [[]], 3], ["_objectUnderCursor", objNull, [objNull]]];
+    
+	// Use select (is faster!) to check if there was an object under the cursor or not,
+	// If the object under cursor is null (nothing was selected), then prompt the user to select object(s) by calling Achilles_fnc_SelectUnits.
+	// But if the module had been placed upon an object, then return that object surounded by brackets (add it to an array). 
+	private _selectedObjects = [[_objectUnderCursor], (["Objects"] call Achilles_fnc_SelectUnits)] select (isNull _objectUnderCursor);
+
+	// If the selection was canceled, exit the script to prevent any issues and errors.
+	if (isNil "_selectedObjects") exitWith {};
+
+	// If the selection is empty, also exit, but with a message.
+	// Side note: using isEqualTo [] is faster than count _selectedObjects == 0. So always try to improve performance when ever possible.
+	if (_selectedObjects isEqualTo []) exitWith 
+	{
+		// This is only from 0.1.0 update and higher! Use old Ares_fnc_ShowZeusMessage and playSound "FD_Start_F" if below that version! Syntax is the same.
+		// Show the message to the Curator.
+		["No object was selected!"] call Achilles_fnc_showZeusErrorMessage;
+	};
+
+	// If everything went good, then log the variables.
+	systemChat format ["Position: %1 and Selected objects: %2", _position, _selectedObjects];
+}] call Ares_fnc_RegisterCustomModule;
+```
 
 As you see in the line with [systemChat](https://community.bistudio.com/wiki/systemChat), there are two private variables available:
 - &#95;module_position&nbsp;&nbsp;&nbsp;&nbsp;_ARRAY_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns [position AGLS](https://community.bistudio.com/wiki/Position#PositionAGLS) where the module was placed.
@@ -102,22 +111,36 @@ Slider | _SCALAR_ | Returns the slider value (between 0 and 1).
 *Note that currently only a single "sides" control is supported per dialog. 
 
 Here is an example of a dialog that integrates several available control types:
-> _dialog_result = ["Test Dialog",<br>
-> [<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;["Combo Box Control", ["Choice 1","Choice 2"], 1],<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;["Text Control", "", "default text"],<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;["Slider Control", "SLIDER", 1],<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;["Side Control", "SIDE", 2]<br>
-> ]] call [Ares_fnc_showChooseDialog](https://github.com/oOKexOo/AresModAchillesExpansion/blob/master/%40AresModAchillesExpansion/addons/ui_f/functions/dynamic/fn_ShowChooseDialog.sqf);<br>
-> if (count _dialog_result == 0) exitWith {};<br>
-> <br>
-> systemChat format ["Combo Box Result: %1", _dialog_result select 0];<br>
-> systemChat format ["Typed Text: %1", _dialog_result select 1];<br>
-> systemChat format ["Slider Result: %1", _dialog_result select 2];<br>
-> systemChat format ["Selected Side: %1", _dialog_result select 3];
+```sqf
+private _dialogResult =
+[
+	"Test Dialog",
+	[
+		// The last number is optional! If you want the first selection you can remove the number.
+		["Combo Box Control", ["Choice 1","Choice 2"], 1],
+		["Text Control", "", "default text"],
+		["Slider Control", "SLIDER", 1],
+		["Side Control", "SIDE", 2]
+	]
+] call Ares_fnc_showChooseDialog;
+
+// If the dialog was closed.
+if (_dialogResult isEqualTo []) exitWith{};
+
+// Get the selected data
+_dialogResult params ["_comboBoxResult", "_typedText", "_sliderResult", "_side"];
+
+// Output the data to the chat.
+systemChat format ["Combo Box Result: %1", _comboBoxResult];
+systemChat format ["Typed Text: %1", _typedText];
+systemChat format ["Slider Result: %1", _sliderResult];
+systemChat format ["Selected Side: %1", _side];
+```
 
 Note that if the dialog is cancled, the function returns an empty array. In order to catch that case, the following line was introduced:<br>
-> if (count _dialog_result == 0) exitWith {};
+```sqf
+if (_dialogResult isEqualTo []) exitWith {};
+```
 
 <br>You should get the same result as below:<br><br>
 ![](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/wiki_dynamic_dialog.png?raw=true)
