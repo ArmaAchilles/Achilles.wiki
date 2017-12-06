@@ -103,7 +103,7 @@ The data type of the array element depends on the control type:<br>
 
 Control Type | Data Type | Description
 --- | --- | ---
-Combo Box | _SCALAR_ | Choice index (index given by array of choices starting with 0).
+Combo Box | _SCALAR_ | Choice index (index given by the array of choices starting with 0).
 Text | _STRING_ | Returns the text.
 Slider | _SCALAR_ | Returns the slider value (between 0 and 1).
 *Sides | _SCALAR_ | Value mapping: 0 => sideLogic; 1 => east; 2 => west; 3 => independent; 4 => civilian. The values correspond to "side ID" + 1 (except for sideLogic); also see [BIS_fnc_sideType](https://community.bistudio.com/wiki/BIS_fnc_sideType) and [BIS_fnc_sideName](https://community.bistudio.com/wiki/BIS_fnc_sideName).
@@ -137,7 +137,7 @@ systemChat format ["Slider Result: %1", _sliderResult];
 systemChat format ["Selected Side: %1", _side];
 ```
 
-Note that if the dialog is cancled, the function returns an empty array. In order to catch that case, the following line was introduced:<br>
+Note that if the dialog is cancled, the function returns an empty array. In order to catch that case, the following line is added:<br>
 ```sqf
 if (_dialogResult isEqualTo []) exitWith {};
 ```
