@@ -49,10 +49,17 @@ A template to integrate the [Selection Option](https://github.com/oOKexOo/AresMo
 	// Get all the passed parameters
     params [["_position", [0,0,0], [[]], 3], ["_objectUnderCursor", objNull, [objNull]]];
     
-	// Use select (is faster!) to check if there was an object under the cursor or not,
+	// We check if there is a object under the cursor or not,
 	// If the object under cursor is null (nothing was selected), then prompt the user to select object(s) by calling Achilles_fnc_SelectUnits.
 	// But if the module had been placed upon an object, then return that object surounded by brackets (add it to an array). 
-	private _selectedObjects = [[_objectUnderCursor], (["Objects"] call Achilles_fnc_SelectUnits)] select (isNull _objectUnderCursor);
+    private _selectedObjects = if (isNull _objectUnderCursor) then
+    {
+        ["Objects"] call Achilles_fnc_SelectUnits;
+    }
+    else
+    {
+        [_objectUnderCursor];
+    };
 
 	// If the selection was canceled, exit the script to prevent any issues and errors.
 	if (isNil "_selectedObjects") exitWith {};
