@@ -18,7 +18,7 @@ You can either execute that line with the “Execute Code” module yourself or 
 >```SQF
 >If (local player) then
 >{
->    missionNamespace setVariable ['Ares_Allow_Zeus_To_Execute_Code', false];
+>	missionNamespace setVariable ['Ares_Allow_Zeus_To_Execute_Code', false];
 >};
 >```
 Note that the module will still be available for admins (since V.0.0.5).
