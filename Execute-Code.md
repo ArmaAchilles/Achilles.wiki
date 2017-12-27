@@ -11,16 +11,16 @@ This page is dedicated to the "Execute Code" module. This module allows you exec
 ### Restricting the module:
 The "Execute Code" module is very powerful for a Zeus with knowledge of scripting. With great power there also comes responsibility.<br>
 If you do not want to enable the module for anyone, you can block the module with the code below (local execution):
-
->[missionNamespace](https://community.bistudio.com/wiki/missionNamespace) [setVariable](https://community.bistudio.com/wiki/setVariable) ['Ares_Allow_Zeus_To_Execute_Code', false, true];
-
+>```SQF
+>missionNamespace setVariable ['Ares_Allow_Zeus_To_Execute_Code', false, true];
+>```
 You can either execute that line with the “Execute Code” module yourself or add the line below in your [init.sqf](https://community.bistudio.com/wiki/Event_Scripts) in the mission folder:
-
->If (local player) then<br>
->{<br>
->&nbsp;&nbsp;&nbsp;&nbsp;[missionNamespace](https://community.bistudio.com/wiki/missionNamespace) [setVariable](https://community.bistudio.com/wiki/setVariable) ['Ares_Allow_Zeus_To_Execute_Code', false];<br>
->};<br>
-
+>```SQF
+>If (local player) then
+>{
+>    missionNamespace setVariable ['Ares_Allow_Zeus_To_Execute_Code', false];
+>};
+>```
 Note that the module will still be available for admins (since V.0.0.5).
 
 ### Build-in script arguments:
