@@ -148,4 +148,4 @@ Note that if the dialog is cancled, the function returns an empty array. In orde
 >```
 
 <br>You should get the same result as below:<br><br>
-![](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/wiki_dynamic_dialog.png?raw=true)
+![](https://github.com/ArmaAchilles/AresModAchillesExpansion/blob/master/Pictures/wiki_dynamic_dialog.png?raw=true)
