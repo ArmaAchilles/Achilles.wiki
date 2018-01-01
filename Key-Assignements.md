@@ -6,7 +6,7 @@
 ### Vanilla key assignments:
 Note that there are vanilla hotkeys for Zeus which can be changed.<br>
 
-![](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.6)/Pictures/wiki_zeus_keybindings.png)<br><br>
+![](https://github.com/ArmaAchilles/AresModAchillesExpansion/blob/master/Pictures/wiki_zeus_keybindings.png?raw=true)<br><br>
 
 ### Ares/Achilles key assignments:
 Since 0.0.5 you can assign your own key bindings for the build-in hotkey actions:<br><br>
@@ -15,4 +15,4 @@ How to:<br>
 2) Select "Ares Mod - Achilles Expansion" in the combo box "ADDON".<br>
 
 
-![](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.6)/Pictures/wiki_achilles_keybindings.png)<br><br>
+![](https://github.com/ArmaAchilles/AresModAchillesExpansion/blob/master/Pictures/wiki_achilles_keybindings.png?raw=true)<br><br>
