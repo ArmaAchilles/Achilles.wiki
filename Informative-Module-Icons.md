@@ -1,1 +1,1 @@
-![](https://github.com/oOKexOo/AresModAchillesExpansion/blob/(0.0.5)/wiki_placing_modules.png)
+![](https://github.com/ArmaAchilles/AresModAchillesExpansion/blob/master/Pictures/wiki_placing_modules.png?raw=true)
