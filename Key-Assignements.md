@@ -1,18 +1,28 @@
 ### Contents:
-1. [Vanilla key assignments](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Key-Assignements#vanilla-key-assignments)
-2. [Ares/Achilles key assignments](https://github.com/oOKexOo/AresModAchillesExpansion/wiki/Key-Assignements#aresachilles-key-assignments)
+1. [List of Hidden Hotkeys That Cannot Be Changed](https://github.com/ArmaAchilles/AresModAchillesExpansion/wiki/Key-Assignements/_edit#list-of-hidden-hotkeys-that-cannot-be-changed)
+2. [Change Vanilla Key Assignments](https://github.com/ArmaAchilles/AresModAchillesExpansion/wiki/Key-Assignements/_edit#change-vanilla-key-assignments)
+3. [Change Achilles Key Assignments](https://github.com/ArmaAchilles/AresModAchillesExpansion/wiki/Key-Assignements/_edit#change-achilles-key-assignments)
 
+### List of Hidden Hotkeys That Cannot Be Changed:
+#### Vanilla:
+- Save camera position+direction at the *i*th save slot: **LCTRL** + **F**{*i*}
+- Load camera position+direction from the *i*th save slot: **F**{*i*}
+- Hide Zeus interface including the watermark: **LCTRL** + **LSHIFT** + **BACKSPACE**
+#### Achilles:
+- Remote control: **LCTRL** + {*double click on the unit's icon*}
+- Switch unit: **ALT** + {*double click on the unit's icon*}
 
-### Vanilla key assignments:
-Note that there are vanilla hotkeys for Zeus which can be changed.<br>
+### Change Vanilla Key Assignments:
+Zeus key bindings can be changed in the controls options:
+1) Open escape/pause menu
+2) Click on "CONFIGURE" >> "CONTROLS"
+3) Select "Zeus" for the "SHOW:" combo box.
 
-![](https://github.com/ArmaAchilles/AresModAchillesExpansion/blob/master/Pictures/wiki_zeus_keybindings.png?raw=true)<br><br>
+![](https://github.com/ArmaAchilles/AresModAchillesExpansion/blob/master/Pictures/wiki_zeus_keybindings.png?raw=true)
 
-### Ares/Achilles key assignments:
-Since 0.0.5 you can assign your own key bindings for the build-in hotkey actions:<br><br>
-How to:<br>
-1) When you are in the vanilla key assignments GUI, press on "CONFIGURE ADDON".<br>
-2) Select "Ares Mod - Achilles Expansion" in the combo box "ADDON".<br>
+### Change Achilles Key Assignments:
+Since 0.0.5 you can assign your own key bindings for most build-in hotkey actions:
+1) When you are in the vanilla key assignments GUI, press on "CONFIGURE ADDON".
+2) Select "Ares Mod - Achilles Expansion" for the combo box "ADDON".
 
-
-![](https://github.com/ArmaAchilles/AresModAchillesExpansion/blob/master/Pictures/wiki_achilles_keybindings.png?raw=true)<br><br>
+![](https://github.com/ArmaAchilles/AresModAchillesExpansion/blob/master/Pictures/wiki_achilles_keybindings.png?raw=true)
