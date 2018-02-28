@@ -1,7 +1,7 @@
 ### Contents:
-1. [List of Hidden Hotkeys That Cannot Be Changed](https://github.com/ArmaAchilles/AresModAchillesExpansion/wiki/Key-Assignements/_edit#list-of-hidden-hotkeys-that-cannot-be-changed)
-2. [Change Vanilla Key Assignments](https://github.com/ArmaAchilles/AresModAchillesExpansion/wiki/Key-Assignements/_edit#change-vanilla-key-assignments)
-3. [Change Achilles Key Assignments](https://github.com/ArmaAchilles/AresModAchillesExpansion/wiki/Key-Assignements/_edit#change-achilles-key-assignments)
+1. [List of Hidden Hotkeys That Cannot Be Changed](https://github.com/ArmaAchilles/AresModAchillesExpansion/wiki/Key-Assignements/#list-of-hidden-hotkeys-that-cannot-be-changed)
+2. [Change Vanilla Key Assignments](https://github.com/ArmaAchilles/AresModAchillesExpansion/wiki/Key-Assignements/#change-vanilla-key-assignments)
+3. [Change Achilles Key Assignments](https://github.com/ArmaAchilles/AresModAchillesExpansion/wiki/Key-Assignements/#change-achilles-key-assignments)
 
 ### List of Hidden Hotkeys That Cannot Be Changed:
 #### Vanilla:
