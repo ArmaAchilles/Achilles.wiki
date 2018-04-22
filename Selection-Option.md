@@ -6,8 +6,8 @@ Note that the "Selection Option" is also used in modules like "Attach to" and "H
 
 Once the "Selection Option" is active, you have two choices:<br>
 
-1. Cancle with **`ESCAPE`**.
-2. Select objects with your mouse cursor and submit with **`ENTER`**.
+1. Cancel by pressing the **`ESCAPE`** key.
+2. Select objects with your mouse cursor and submit by pressing the **`ENTER`** key.
 
 Active "Selection Option" (note the instruction on top and the Advanced Hint on "Selection Option" on the right):<br><br>
 ![](https://raw.githubusercontent.com/ArmaAchilles/AresModAchillesExpansion/master/Pictures/wiki_selection_option.png)
