@@ -4,27 +4,27 @@ In order to get it working properly, you have to define the "name", "duration" a
 - More information about custom music in missions is available on the [BIKI](https://community.bistudio.com/wiki/Description.ext#CfgMusic).<br>
 
 ### Example:
-```c++
-class cfgMusic
-{
-	tracks[] = {};
+> ```sqf
+> class cfgMusic
+> {
+> 	tracks[] = {};
 
-	class ArmA2_Reforger
-	{
-		// Display Name
-		name = "ArmA2 Reforger";
+> 	class ArmA2_Reforger
+> 	{
+> 		// Display Name
+> 		name = "ArmA2 Reforger";
 
-		// Given in seconds; Is converted to mm:ss format when displayed in the Zeus interface.
-		duration = 155;
+> 		// Given in seconds; Is converted to mm:ss format when displayed in the Zeus interface.
+> 		duration = 155;
 
-		// Music category (default available: "Lead", "Action", "Stealth" or "Calm")
-		musicClass = "Lead";
+> 		// Music category (default available: "Lead", "Action", "Stealth" or "Calm")
+> 		musicClass = "Lead";
 
-		// Use this path syntax only where there is music in the MISSION files
-		sound[] = {"music\Ambient08_Reforger.ogg", db+10, 1.0};
+> 		// Use this path syntax only where there is music in the MISSION files
+> 		sound[] = {"music\Ambient08_Reforger.ogg", db+10, 1.0};
 
-		// Use this path syntax only where there is music in the ADDON (PBO) files
-		sound[] = {"\music\Ambient08_Reforger.ogg", db+10, 1.0};
-	};
-};
-```
+> 		// Use this path syntax only where there is music in the ADDON (PBO) files
+> 		sound[] = {"\music\Ambient08_Reforger.ogg", db+10, 1.0};
+> 	};
+> };
+> ```
