@@ -1,5 +1,5 @@
 ### Notes:
-- You can add custom music in your mission which is available in the "Music" module. In order to get it working properly, you have to define the "name", "duration" and "musicClass" attributes in your custom music class.
+- You can add custom music, which is available in the "Music" module. In order to get it working properly, you have to define the "name", "duration" and "musicClass" attributes in your custom music class.
 - The code below can either be in the config.cpp of your addon or the description.ext of your mission. Note the difference in the path syntax for each case.
 - More information about custom music in missions is available on the [BIKI](https://community.bistudio.com/wiki/Description.ext#CfgMusic).
 
