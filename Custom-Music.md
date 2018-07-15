@@ -20,7 +20,7 @@ In order to get it working properly, you have to define the "name", "duration" a
 > 		// Music category (default available: "Lead", "Action", "Stealth" or "Calm")
 > 		musicClass = "Lead";
 >
-> 		// Use this path syntax when you refer to a file in the music folder of your mission folder.
+> 		// Use this path syntax when you refer to a file in the music folder of your mission.
 > 		sound[] = {"music\Ambient08_Reforger.ogg", db+10, 1.0};
 >
 > 		// Use this path syntax when you refer to a file in the music folder of your addon.
