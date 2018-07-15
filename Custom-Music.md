@@ -1,23 +1,30 @@
 ### Notes:
-- You can add custom music in your mission which are available in the "Music" module.<br>
+- You can add custom music in your mission which is available in the "Music" module.<br>
 In order to get it working properly, you have to define the "name", "duration" and "musicClass" attributes in your custom music class.<br>
 - More information about custom music in missions is available on the [BIKI](https://community.bistudio.com/wiki/Description.ext#CfgMusic).<br>
 
 ### Example:
-> class CfgMusic<br>
-> {<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;tracks[]={};<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;class ArmA2_Reforger<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;{<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// Display Name<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;name = "ArmA2 Reforger";<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// Given in seconds; Is converted to mm:ss and shown in Zeus interface.<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;duration = 155;<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// Music category (can be "Lead", "Action", "Stealth" or "Calm").<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;musicClass = "Lead";<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sound[] = {"music\Ambient08_Reforger.ogg", db+10, 1.0};<br>
-> &nbsp;&nbsp;&nbsp;&nbsp;};<br>
-> };
+```c++
+class cfgMusic
+{
+	tracks[] = {};
+
+	class ArmA2_Reforger
+	{
+		// Display Name
+		name = "ArmA2 Reforger";
+
+		// Given in seconds; Is converted to mm:ss format when displayed in the Zeus interface.
+		duration = 155;
+
+		// Music category (default available: "Lead", "Action", "Stealth" or "Calm")
+		musicClass = "Lead";
+
+		// Use this path syntax only where there is music in the MISSION files
+		sound[] = {"music\Ambient08_Reforger.ogg", db+10, 1.0};
+
+		// Use this path syntax only where there is music in the ADDON (PBO) files
+		sound[] = {"\music\Ambient08_Reforger.ogg", db+10, 1.0};
+	};
+};
+```
