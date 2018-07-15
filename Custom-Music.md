@@ -20,11 +20,11 @@ In order to get it working properly, you have to define the "name", "duration" a
 > 		// Music category (default available: "Lead", "Action", "Stealth" or "Calm")
 > 		musicClass = "Lead";
 >
-> 		// Use this path syntax only where there is music in the MISSION files
+> 		// Use this path syntax when you refer to a file in the music folder in your mission folder.
 > 		sound[] = {"music\Ambient08_Reforger.ogg", db+10, 1.0};
 >
-> 		// Use this path syntax only where there is music in the ADDON (PBO) files
-> 		sound[] = {"\music\Ambient08_Reforger.ogg", db+10, 1.0};
+> 		// Use this path syntax when you refer to a file in the music folder in your addon.
+> 		sound[] = {"\<addon prefix>\music\Ambient08_Reforger.ogg", db+10, 1.0};
 > 	};
 > };
 > ```
