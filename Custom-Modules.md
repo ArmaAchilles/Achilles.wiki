@@ -147,10 +147,5 @@ Note that if the dialog is cancled, the function returns an empty array. In orde
 > if (_dialogResult isEqualTo []) exitWith {};
 > ```
 
-Note that if the dialog is cancled, the function returns an empty array. In order to catch that case, the following line is added:<br>
-> ```sqf
-> if (_dialogResult isEqualTo []) exitWith {};
-> ```
-
 <br>You should get the same result as below:<br><br>
 ![](https://github.com/ArmaAchilles/AresModAchillesExpansion/blob/master/Pictures/wiki_dynamic_dialog.png?raw=true)
