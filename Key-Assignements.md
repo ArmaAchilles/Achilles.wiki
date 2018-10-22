@@ -5,8 +5,8 @@
 
 ### List of Hidden Hotkeys That Cannot Be Changed:
 #### Vanilla:
-- Save camera position+direction at the *i*th save slot: **LCTRL** + **F**{*i*}
-- Load camera position+direction from the *i*th save slot: **F**{*i*}
+- Save camera position+direction at the *i*th save slot: **LCTRL** + **F**{*i*} (*e.g.* **LCTRL** + **F1**)
+- Load camera position+direction from the *i*th save slot: **F**{*i*} (*e.g.* **F1**)
 - Hide Zeus interface including the watermark: **LCTRL** + **LSHIFT** + **BACKSPACE**
 #### Achilles:
 - Remote control: **LCTRL** + {*double click on the unit's icon*}
